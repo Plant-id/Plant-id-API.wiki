@@ -8,7 +8,7 @@ Send POST request to `https://api.plant.id/v2/enqueue_identification`. Set `Cont
 - **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
 
 Optional keys:
-- `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter]
+- `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter](https://github.com/Plant-id/Plant-id-API/wiki/Authentication#passing-a-parameter-in-posted-data))
 - `custom_id` - identifier you can set for your purpose
 - `callback_url` - URL where we POST results after identification is completed
 - `latitude` - geographic coordinate (float)
