@@ -26,8 +26,8 @@ Optional keys:
 ```https://api.plant.id/v2/get_identification_result/custom_id/CUSTOM_ID```
 
 Check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and returns its result.
+Send POST request to one of the end points above. Set `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). You can include following keys in the `param` json:
 
-Parameters:
 - **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
 - `plant_details` - list of strings, which determines which information about the plant will be included in the response (if the data is available)
