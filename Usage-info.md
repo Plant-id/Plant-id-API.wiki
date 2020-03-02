@@ -3,8 +3,7 @@ You can use following request to get stats about your API key limits and usage.
 ```https://api.plant.id/v2/usage_info```
 
 ## Request
-Send POST request to the end point above. Set `Content-Type` to `"application/json"` in headers. Include following key in the `param` json:
-- **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
+Send POST request to the end point above. Set `Content-Type` to `"application/json"` in headers. Do not forget to [authenticate](https://github.com/Plant-id/Plant-id-API/wiki/Authentication).
 
 ## Response
 The response is a simple json.
