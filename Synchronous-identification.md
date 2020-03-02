@@ -12,7 +12,7 @@ Send POST request to: `https://api.plant.id/v2/identify`. Set the `Content-Type`
 - **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
 - **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
 
-Other optional parameters:
+Other optional keys:
 - `custom_id` - identifier you can set for your purpose
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
