@@ -19,7 +19,7 @@ Other optional keys:
 - `modifiers` - list of strings: 
     - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
-- `datetime` - time in seconds (int)
+- `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
 - `plant_details` - list of strings, which determines which information about the plant will be included in the response (if the data is available)
