@@ -8,7 +8,7 @@ _For your production use we recommend the asynchronous option._
 Send plant photos to our back end, wait for identification, and return the result.
 
 ### Request
-POST request with two required parameters:
+Send POST request to: `https://api.plant.id/v2/identify`. Set the `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). Include following keys in the `param` json:
 - **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
 - **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
 
