@@ -8,11 +8,11 @@ _For your production use we recommend the asynchronous option._
 Send plant photos to our back end, wait for identification, and return the result.
 
 ### Request
-Send POST request to: `https://api.plant.id/v2/identify`. Set the `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). Include following keys in the `param` json:
-- **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
+Send POST request to: `https://api.plant.id/v2/identify`. Set the `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). Include following key in the `param` json:
 - **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
 
 Other optional keys:
+- `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter](https://github.com/Plant-id/Plant-id-API/wiki/Authentication#passing-a-parameter-in-posted-data))
 - `custom_id` - identifier you can set for your purpose
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
