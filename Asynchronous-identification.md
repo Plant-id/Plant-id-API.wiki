@@ -4,11 +4,11 @@
 Send photos for identification (and retrieve the result later with another request).
 
 ### Request
-Send POST request to `https://api.plant.id/v2/enqueue_identification`. Set `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). Include following keys in the `param` json:
-- **`api_key`**- your [API key](https://web.plant.id/plant-identification-api/)
+Send POST request to `https://api.plant.id/v2/enqueue_identification`. Set `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). Include the following key in the `param` json:
 - **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
 
 Optional keys:
+- `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter]
 - `custom_id` - identifier you can set for your purpose
 - `callback_url` - URL where we POST results after identification is completed
 - `latitude` - geographic coordinate (float)
