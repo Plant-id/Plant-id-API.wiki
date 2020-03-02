@@ -5,7 +5,7 @@ _For your production use we recommend the asynchronous option._
 ## Synchronous identification
 ```https://api.plant.id/v2/identify```
 
-Send plant photos to our back end, wait for identification, and return the result. If the identification takes more than the `identification_timeout`, return identification info without any suggestions.
+Send plant photos to our back end, wait for identification, and return the result.
 
 ### Request
 POST request with two required parameters:
@@ -21,7 +21,7 @@ Other optional parameters:
     - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
 - `datetime` - time in seconds (int)
-- `identification_timeout` - seconds (int, default `20`, max. `20`)
+- `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
 - `plant_details` - list of strings, which determines which information about the plant will be included in the response (if the data is available)
     - `"common_names"` - list of common names of the plant in the language specified in `plant_language`
