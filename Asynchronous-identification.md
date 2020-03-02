@@ -26,7 +26,9 @@ Optional keys:
 
 ```https://api.plant.id/v2/get_identification_result/custom_id/CUSTOM_ID```
 
-Check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and returns its result.
+Check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and return its result.
+
+### Request
 Send POST request to one of the end points above. Set `Content-Type` to `"application/json"` in headers (or you can use `multipart/form-data`). You can include following keys in the `param` json:
 
 - `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter](https://github.com/Plant-id/Plant-id-API/wiki/Authentication#passing-a-parameter-in-posted-data))
@@ -38,9 +40,9 @@ Send POST request to one of the end points above. Set `Content-Type` to `"applic
     - `"wiki_description"` - description of the plant from Wikipedia with source URL and license
     - `"taxonomy"` - dictionary with the plant taxonomy
 
-If you want to get the results of more identifications, use following POST request:
+If you want to get the results of more identifications, use following end point:
 ```https://api.plant.id/v2/get_identification_result/multiple```
-and specify at least one of the following parameters:
+and specify at least one of the following keys:
 
 - `ids` - list of ids provided by the identification response
 - `custom_ids` - list of ids provided by you in the identification request
