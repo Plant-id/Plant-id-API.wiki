@@ -30,7 +30,7 @@ Other optional keys:
     - `"taxonomy"` - dictionary with the plant taxonomy
 
 ### Response
-The result contains a list of suggestions of possible plant species (taxons). Each suggestion contains:
+The result in the json format contains a list of suggestions of possible plant species (taxons). Each suggestion contains:
 - `scientific_name` - the scientific name of the plant
 - `common_names` - list of common names of the plant (if available)
 - `url` - link to Wikipedia or Google
