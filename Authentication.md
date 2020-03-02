@@ -7,7 +7,7 @@ Python example:
 ```Python
 headers = {
     "Content-Type": "application/json",
-    "Api-Key": key,
+    "Api-Key": "123abc",
     }
 
 response = requests.post("https://api.plant.id/v2/usage_info",
