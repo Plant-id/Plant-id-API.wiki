@@ -16,7 +16,7 @@ Optional keys:
 - `modifiers` - list of strings: 
     - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
-- `datetime` - time in seconds (int)
+- `datetime` - timestamp in seconds (int)
 
 ### Response
 `ID` of the identification. Use it to get the identification result with one of the following requests.
