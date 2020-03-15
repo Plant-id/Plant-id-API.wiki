@@ -20,6 +20,16 @@ Use following credentials:
 - **username:** "client"
 - **password:** _YOUR_API_KEY_
 
+Python example:
+```Python
+headers = {
+    "Content-Type": "application/json",
+     }
+
+response = requests.post("https://api.plant.id/v2/usage_info",
+                         headers=headers, auth=("client", "123abc"))
+```
+
 ## Passing a parameter in POSTed data
 Add an `"api_key"` parameter to your request.
 
