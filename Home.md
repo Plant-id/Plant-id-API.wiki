@@ -26,6 +26,8 @@ For more authentication methods see [Authentication](https://github.com/Plant-id
 
 ## API requests
 
+There are two options how to send identification request - synchronously or asynchronously. 
+
 [Synchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Synchronous-identification)
 
 [Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
