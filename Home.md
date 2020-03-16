@@ -2,7 +2,29 @@
 
 [Plant.id](https://plant.id) offers a plant identification service based on machine learning. Once you [obtain the API key](https://web.plant.id/plant-identification-api/), you can try our example code to speed-up the development of your implementation.
 
-[Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication)
+## API description
+
+Plant.id provides JSON REST API. 
+Basic usage of the API is through POST and GET requests with Content-Type `application/json`. 
+The POST requests usually contain your data in following format:
+```
+{
+    "str_param": "value",
+    "int_param": 123,
+    ...
+}
+```
+In this format images are decoded as base64 strings. As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
+
+
+## Authentication
+
+For authentication you need personal `api_key` ([request one here](https://forms.gle/yK1AY53YkYJjsc8X8)).
+
+The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
+For more authentication methods see [Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication).
+
+## API requests
 
 [Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
 
