@@ -1,7 +1,3 @@
-There are two options how to send identification request - synchronously or asynchronously.
-
-_For your production use we recommend the asynchronous option._
-
 ## Synchronous identification
 ```https://api.plant.id/v2/identify```
 
