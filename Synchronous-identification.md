@@ -49,7 +49,7 @@ The result in the json format contains a list of suggestions of possible plant s
       "latitude":"None",
       "longitude":"None",
       "datetime":"2020-02-25"
-},
+   },
    "uploaded_datetime":1582657674.229304,
    "finished_datetime":1582657678.952631,
    "images":["..."],
