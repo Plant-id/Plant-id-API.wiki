@@ -26,9 +26,9 @@ For more authentication methods see [Authentication](https://github.com/Plant-id
 
 ## API requests
 
-[Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
-
 [Synchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Synchronous-identification)
+
+[Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
 
 [Usage info](https://github.com/Plant-id/Plant-id-API/wiki/Usage-info)
 
