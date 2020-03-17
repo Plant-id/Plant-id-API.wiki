@@ -39,7 +39,7 @@ Output example:
 
 `"plant_details": ["wiki_description"]`
 
-The response will contain description of the plant from Wikipedia with source url and license.
+The response will contain a dictionary with the description of the plant from Wikipedia, source URL and license name and license URL. The description is in the language specified in the `plant_language` parameter.
 
 Output example:
 ```JSON
