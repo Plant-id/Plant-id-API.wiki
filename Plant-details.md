@@ -8,7 +8,7 @@ Be aware, that **not every plant has all details available**!
 ## Common names
 `"plant_details": ["common_names"]`
 
-The response will contain list of strings with common names of the plant in the language specified in the `plant_language` parameter.
+The response contains a list of strings with common names of the plant in the language specified in the `plant_language` parameter.
 
 Output example:
 ```JSON
@@ -18,7 +18,7 @@ Output example:
 ## URL
 `"plant_details": ["url"]`
 
-The response will contain string with the link to the page with the plant profile (usually Wikipedia or Google).
+The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
 
 Output example:
 ```JSON
@@ -28,7 +28,7 @@ Output example:
 ## Scientific name
 `"plant_details": ["name_authority"]`
 
-The response will contain string with the scientific name of the plant.
+The response contains a string with the scientific name of the plant.
 
 Output example:
 ```JSON
@@ -39,7 +39,9 @@ Output example:
 
 `"plant_details": ["wiki_description"]`
 
-The response will contain a dictionary with the description of the plant from Wikipedia, source URL and license name and license URL. The description is in the language specified in the `plant_language` parameter.
+The response contains a dictionary with the description of the plant from Wikipedia, source URL, license name and license URL. The description is in the language specified in the `plant_language` parameter.
+
+You are obliged to state the license info, if you use the description!
 
 Output example:
 ```JSON
@@ -54,7 +56,7 @@ Output example:
 ## Taxonomy
 `"plant_details": ["taxonomy"]`
 
-The response will contain dictionary with the plant taxonomy.
+The response contains a dictionary with the plant taxonomy.
 
 Output example:
 ```JSON
