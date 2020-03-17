@@ -31,8 +31,7 @@ Check whether identification with given `ID` (or your `CUSTOM_ID`) has been alre
 
 Optional parameters:
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
-- `plant_details` - list of strings, which determines which information about the plant will be included in the response (if the data is available) - [see more details](....)
-
+- `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available strings](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
 If you want to get the results of more identifications, use following end point:
 ```https://api.plant.id/v2/get_identification_result/multiple```
