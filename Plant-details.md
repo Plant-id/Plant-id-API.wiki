@@ -1,0 +1,69 @@
+There is a list of additional information you can get in the response of the `\identify` or `\get_identification_result` request.
+To get specific information, include strings listed bellow in the list of `plant_details` parameter.
+
+So if you want to get, for example, *common names*, *taxonomy* and *URL* of the suggested plants, this should be in your request: `"plant_details": ["common_names", "taxonomy", "url"]`.
+
+Be aware, that **not every plant has all details available**!
+
+## Common names
+`"plant_details": ["common_names"]`
+
+The response will contain list of strings with common names of the plant in the language specified in the `plant_language` parameter.
+
+Output example:
+```JSON
+"common_names": ["Common dandelion", "Dandelion"]
+```
+
+## URL
+`"plant_details": ["url"]`
+
+The response will contain string with the link to the page with the plant profile (usually Wikipedia or Google).
+
+Output example:
+```JSON
+"url": "http://en.wikipedia.org/wiki/Taraxacum_officinale"
+```
+
+## Scientific name
+`"plant_details": ["name_authority"]`
+
+The response will contain string with the scientific name of the plant.
+
+Output example:
+```JSON
+"name_authority": "Taraxacum officinale F.H.Wigg."
+```
+
+## Description from Wikipedia
+
+`"plant_details": ["wiki_description"]`
+
+The response will contain description of the plant from Wikipedia with source url and license.
+
+Output example:
+```JSON
+"wiki_description": {
+    "value": "Taraxacum officinale, the common dandelion (often simply called \"dandelion\"), is a flowering herbaceous perennial plant of the family Asteraceae (Compositae).\nIt can be found growing in temperate regions of the world, in lawns, on roadsides, on disturbed banks and shores of water ways, and other areas with moist soils. T. officinale is considered a weed, especially in lawns and along roadsides, but it is sometimes used as a medical herb and in food preparation. Common dandelion is well known for its yellow flower heads that turn into round balls of silver tufted fruits that disperse in the wind.  These balls are called \"blowballs\" or \"clocks\" in both British and American English.",
+    "citation": "http://en.wikipedia.org/wiki/Taraxacum_officinale",
+    "license_name": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+}
+```
+
+## Taxonomy
+`"plant_details": ["taxonomy"]`
+
+The response will contain dictionary with the plant taxonomy.
+
+Output example:
+```JSON
+"taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Asterales",
+    "family": "Asteraceae",
+    "genus": "Taraxacum"
+}
+```
