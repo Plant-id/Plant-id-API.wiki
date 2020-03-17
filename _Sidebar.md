@@ -4,6 +4,8 @@
 
 [Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication)
 
+---
+
 [Synchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Synchronous-identification)
 
 [Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
