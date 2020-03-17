@@ -18,12 +18,7 @@ Optional parameters:
 - `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
-- `plant_details` - list of strings, which determines which information about the plant will be included in the response (if the data is available)
-    - `"common_names"` - list of common names of the plant in the language specified in `plant_language`
-    - `"url"` - link to page with the plant profile (usually Wikipedia)
-    - `"name_authority"` - scientific name of the plant
-    - `"wiki_description"` - description of the plant from Wikipedia with source url and license
-    - `"taxonomy"` - dictionary with the plant taxonomy
+- `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available strings](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
 ### Response
 The result in the JSON format contains a list of suggestions of possible plant species (taxons). Each suggestion contains:
