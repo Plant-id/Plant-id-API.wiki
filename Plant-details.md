@@ -3,6 +3,8 @@ To get specific information, include strings listed bellow in the list of `plant
 
 So if you want to get, for example, *common names*, *taxonomy* and *URL* of the suggested plants, this should be in your request: `"plant_details": ["common_names", "taxonomy", "url"]`.
 
+Some details are language-specific, be sure to set the desired language in the `plant_language` parameter. The value of this parameter is a string with language [ISO 639-1 code](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes).
+
 Be aware, that **not every plant has all details available**!
 
 ## Common names
@@ -14,6 +16,8 @@ Output example:
 ```JSON
 "common_names": ["Common dandelion", "Dandelion"]
 ```
+
+In English, the 7561 most common plants have at least one common name.
 
 ## URL
 `"plant_details": ["url"]`
@@ -52,6 +56,8 @@ Output example:
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
 }
 ```
+
+In English, the 8413 most common plants have a description.
 
 ## Taxonomy
 `"plant_details": ["taxonomy"]`
