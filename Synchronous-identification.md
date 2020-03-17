@@ -35,6 +35,8 @@ The result in the JSON format contains a list of suggestions of possible plant s
 - `confirmed` - confirmation status
 - ...
 
+If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
+
 #### Response example
 ```json
 {
