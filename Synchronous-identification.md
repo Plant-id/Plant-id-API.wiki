@@ -5,10 +5,9 @@ Send plant photos to our back end, wait for identification, and return the resul
 
 ### Request
 Required parameters:
-- **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
+- **`images`** - list of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
 
 Optional parameters:
-- `api_key`- your [API key](https://web.plant.id/plant-identification-api/) (if you are [authenticating with parameter](https://github.com/Plant-id/Plant-id-API/wiki/Authentication#passing-a-parameter-in-posted-data))
 - `custom_id` - identifier you can set for your purpose
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
