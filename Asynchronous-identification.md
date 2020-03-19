@@ -5,7 +5,7 @@ Send photos for identification and retrieve the result later with another reques
 
 ### Request
 Required parameters:
-- **`images`** - one ore more images of the plant you want to identify (string - base64 or a file)
+- **`images`** - list of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
 
 Optional parameters:
 - `custom_id` - identifier you can set for your purpose
