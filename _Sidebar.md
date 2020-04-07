@@ -18,4 +18,8 @@
 
 ---
 
+[Plant details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
+
+---
+
 [API v1 documentation \[DEPRECATED\]](https://github.com/Plant-id/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
