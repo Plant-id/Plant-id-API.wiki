@@ -75,3 +75,22 @@ Output example:
     "genus": "Taraxacum"
 }
 ```
+
+## Synonyms
+`"plant_details": ["synonyms"]`
+
+The response contains a list of other names of the plant.
+
+Output example:
+```JSON
+"synonyms": [
+    "Taraxacum kok-saghyz",
+    "Taraxacum vulgare",
+    "Taraxacum palustre var. vulgare",
+    "Leontodon taraxacum",
+    "Leontodon vulgare",
+    "Taraxacum almaatense",
+    "Taraxacum dens-leonis",
+    "Taraxacum vulgare"
+]
+```
