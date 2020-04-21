@@ -21,68 +21,88 @@ Optional parameters:
 
 ### Response
 The result in the JSON format contains a list of suggestions of possible plant species (taxons). Each suggestion contains:
-- `scientific_name` - the scientific name of the plant
-- `common_names` - list of common names of the plant (if available)
-- `url` - link to Wikipedia or Google
+- `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
+- `plant_name` - name of the plant in our database
+- `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 - `probability` - certainty level that suggested plant is the one from the photo
-- `similar_images` - representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `parameters` list of the request.)
-- `confirmed` - confirmation status
-- ...
+- `confirmed` - confirmation status (bool)
+- `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`)
 
 If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
 
 #### Response example
 ```json
 {
-   "id":1057230,
-   "custom_id":"None",
-   "callback_url":"None",
-   "meta_data":{
-      "latitude":"None",
-      "longitude":"None",
-      "datetime":"2020-02-25"
-   },
-   "uploaded_datetime":1582657674.229304,
-   "finished_datetime":1582657678.952631,
-   "images":["..."],
-   "suggestions":[
+   "id": 1676083,
+   "custom_id": "None",
+   "meta_data": {
+      "latitude": "None",
+      "longitude": "None",
+      "datetime": "2020-04-21"
+      },
+   "uploaded_datetime": 1587479434.75245,
+   "finished_datetime": 1587479436.115493,
+   "images": [
       {
-         "plant_name":"Cissus",
-         "plant_details":{
-            "scientific_name":"Cissus",
-            "structured_name":{
-               "genus":"cissus"
-
-},
-            "common_names":"None",
-            "url":"http://en.wikipedia.org/wiki/Cissus",
-            "name_authority":"None",
-            "wiki_description":{
-               "value":"Cissus is a genus of approximately 350 species of lianas (woody vines) in the grape family (Vitaceae). They have a cosmopolitan distribution, though the majority are to be found in the tropics.",
-               "citation":"http://en.wikipedia.org/wiki/Cissus",
-               "license_name":"CC BY-SA 3.0",
-               "license_url":"https://creativecommons.org/licenses/by-sa/3.0/"
-            
-},
-            "taxonomy":{
-               "kingdom":"Plantae",
-               "phylum":"Tracheophyta",
-               "class":"Magnoliopsida",
-               "order":"Vitales",
-               "family":"Vitaceae",
-               "genus":"Cissus"           
-}      
-},
-         "probability":0.44523655283089236,
-         "confirmed":false,
-         "similar_images":"..."
-      
-},
-"..." 
-],
-   "modifiers":"...",
-   "secret":"...",
-   "fail_cause":"None",
-   "countable":true
+         "file_name": "b984e5c86adc4a7b9592a6291e2ae264.jpg",
+         "url": "https: //plant.id/media/images/b984e5c86adc4a7b9592a6291e2ae264.jpg"
+      }
+   ],
+   "suggestions": [
+      {
+         "id": 11447935,
+         "plant_name": "Taraxacum officinale",
+         "plant_details": {
+            "scientific_name": "Taraxacum officinale",
+            "structured_name": {
+               "genus": "taraxacum",
+               "species": "officinale"
+            },
+            "common_names": [
+               "Common dandelion",
+               "Dandelion"
+            ],
+            "url": "http: //en.wikipedia.org/wiki/Taraxacum_officinale",
+            "name_authority": "Taraxacum officinale F.H.Wigg.",
+            "wiki_description": {
+               "value": "Taraxacum officinale, the common dandelion is...",
+               "citation": "http: //en.wikipedia.org/wiki/Taraxacum_officinale",
+               "license_name": "CC BY-SA 3.0",
+               "license_url": "https: //creativecommons.org/licenses/by-sa/3.0/"
+            },
+            "taxonomy": {
+               "kingdom": "Plantae",
+               "phylum": "Tracheophyta",
+               "class": "Magnoliopsida",
+               "order": "Asterales",
+               "family": "Asteraceae",
+               "genus": "Taraxacum"
+            },
+            "synonyms": [
+               "Taraxacum kok-saghyz",
+               "..."
+            ]
+         },
+         "probability": 0.40959510325000664,
+         "confirmed": false,
+         "similar_images": [
+            {
+               "id": "d7066da4d2897d9cf9ef2fdcd51afb89",
+               "similarity": 0.9362026169394976,
+               "url": "https: //storage.googleapis.com/plant_id_images/similar_images/2019_05/images/Taraxacum officinale/d7066da4d2897d9cf9ef2fdcd51afb89.jpg",
+               "url_small": "https: //storage.googleapis.com/plant_id_images/similar_images/2019_05/images/Taraxacum officinale/d7066da4d2897d9cf9ef2fdcd51afb89.small.jpg"
+            },
+            {"..."}
+         ]
+      },
+      {"..."}
+   ],
+   "modifiers": [
+      "crops_medium",
+      "similar_images"
+      ],
+   "secret": "...",
+   "fail_cause": "None",
+   "countable": true
 }
 ```
