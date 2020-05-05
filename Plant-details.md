@@ -59,6 +59,38 @@ Output example:
 
 In English, the 8413 most common plants have a description.
 
+## Wikipedia Images 
+`"plant_details": ["wiki_image"]`
+
+The response contains a selected representative image.
+
+
+`"plant_details": ["wiki_images"]`
+
+The response contains other images of the plant.
+
+You are obliged to state the license info, if you use images!
+
+Output example:
+```JSON
+"wiki_image": {
+    "value": "https://storage.googleapis.com/plant_id_knowledge_base/wiki/107/9f466572d46bde1f35e3f55e5763c.jpg", 
+    "citation": "Alvesgaspar", 
+    "license_name": "CC BY-SA 3.0", 
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+},  
+"wiki_images": [
+    {
+        "value": "https://storage.googleapis.com/plant_id_knowledge_base/wiki/78b/7e2998bb60775419ec69423eb6f5c.jpg", 
+        "citation": "RogerR00", 
+        "license_name": "CC BY-SA 3.0", 
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }, 
+    { ... },
+    { ... },
+]
+```
+
 ## Taxonomy
 `"plant_details": ["taxonomy"]`
 
