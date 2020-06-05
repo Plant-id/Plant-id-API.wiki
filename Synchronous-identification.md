@@ -20,7 +20,7 @@ Optional parameters:
 - `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available strings](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
 ### Response
-The result in the JSON format contains a list of suggestions of possible plant species (taxons). Each suggestion contains:
+The result in the JSON format contains a list of suggestions of possible plant species or genuses (taxons). Each suggestion contains:
 - `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
 - `plant_name` - name of the plant in our database
 - `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
