@@ -38,6 +38,12 @@ There are two options how to send identification request - synchronously or asyn
 
 [(Un)confirm suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
+## Usage examples
+- [Python example - synchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/sync_identification_example.py).
+- [Python example - asynchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/async_identification_example.py).
+- [PHP example](https://github.com/Plant-id/Plant-id-API/blob/master/php/sync_identification_example.php)
+- [JavaScript example](https://github.com/Plant-id/Plant-id-API/blob/master/javascript/sync_identification_example.html)
+
 ---
 
 [API v1 documentation \[DEPRECATED\]](https://github.com/Plant-id/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
