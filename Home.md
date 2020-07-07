@@ -38,6 +38,9 @@ There are two options how to send identification request - synchronously or asyn
 
 [(Un)confirm suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
+## API response example
+The result is in the JSON format. See the [example response](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result).
+
 ## Usage examples
 - [Python example - synchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/sync_identification_example.py).
 - [Python example - asynchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/async_identification_example.py).
