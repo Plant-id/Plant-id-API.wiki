@@ -19,7 +19,7 @@ In this format images are decoded as base64 strings. As alternative you can send
 
 ## Authentication
 
-For authentication you need personal `api_key` ([request one here](https://forms.gle/yK1AY53YkYJjsc8X8)).
+For authentication you need personal `api_key` ([request one here](https://web.plant.id/api-access-request/)).
 
 The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
 For more authentication methods see [Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication).
