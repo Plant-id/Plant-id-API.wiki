@@ -126,3 +126,13 @@ Output example:
     "Taraxacum vulgare"
 ]
 ```
+
+## GBIF species id
+`"plant_details": ["gbif_id"]`
+
+The response contains the id of the species used at [https://www.gbif.org](https://www.gbif.org). You can use it to retrieve more information about the plant from [GBIF Species API](https://www.gbif.org/developer/species).
+
+Output example:
+```JSON
+"gbif_id":"5394163"
+```
