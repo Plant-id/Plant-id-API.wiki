@@ -18,6 +18,10 @@
 
 ---
 
+[Response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result)
+
+---
+
 [Plant details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
 ---
