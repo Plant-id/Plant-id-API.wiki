@@ -51,7 +51,7 @@ The result is in the JSON format.
                "Taraxacum kok-saghyz",
                "..."
             ]
-            "gbif_id":"5394163"
+            "gbif_id": "5394163"
          },
          "probability": 0.40959510325000664,
          "confirmed": false,
