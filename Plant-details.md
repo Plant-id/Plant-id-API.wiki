@@ -134,5 +134,5 @@ The response contains the id of the species used at [https://www.gbif.org](https
 
 Output example:
 ```JSON
-"gbif_id":"5394163"
+"gbif_id": "5394163"
 ```
