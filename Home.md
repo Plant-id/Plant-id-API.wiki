@@ -47,6 +47,9 @@ The result is in the JSON format. See the [example response](https://github.com/
 - [PHP example](https://github.com/Plant-id/Plant-id-API/blob/master/php/sync_identification_example.php)
 - [JavaScript example](https://github.com/Plant-id/Plant-id-API/blob/master/javascript/sync_identification_example.html)
 
+## Online support
+If you need help, contact us at [support@plant.id](mailto:support@plant.id).
+
 ---
 
 [API v1 documentation \[DEPRECATED\]](https://github.com/Plant-id/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
