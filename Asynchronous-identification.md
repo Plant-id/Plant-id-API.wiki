@@ -11,6 +11,7 @@ Optional parameters:
 - `custom_id` - identifier you can set for your purpose (int)
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
+- `callback_url` - URL where we POST results after identification is completed
 - `modifiers` - list of strings: 
     - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
