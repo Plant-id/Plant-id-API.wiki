@@ -9,7 +9,6 @@ Required parameters:
 
 Optional parameters:
 - `custom_id` - identifier you can set for your purpose (int)
-- `callback_url` - URL where we POST results after identification is completed
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
 - `modifiers` - list of strings: 
