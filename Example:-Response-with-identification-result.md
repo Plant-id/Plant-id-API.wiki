@@ -7,7 +7,7 @@ The result is in the JSON format.
    "meta_data": {
       "latitude": "None",
       "longitude": "None",
-      "datetime": "2020-04-21"
+      "date": "2020-04-21"
       },
    "uploaded_datetime": 1587479434.75245,
    "finished_datetime": 1587479436.115493,
