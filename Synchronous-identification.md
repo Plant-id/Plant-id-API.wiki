@@ -11,8 +11,11 @@ Optional parameters:
 - `custom_id` - identifier you can set for your purpose (int)
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
-- `modifiers` - list of strings: 
-    - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
+- `modifiers` - list of strings:
+    - specify the speed & accuracy of the identification with one of the following modifiers:
+        - `"crops_fast"` - default
+        - `"crops_simple"` - faster with lower accuracy
+        - `"crops_medium"` - slower with higher accuracy
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
 - `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
