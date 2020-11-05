@@ -12,8 +12,11 @@ Optional parameters:
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
 - `callback_url` - URL where we POST results after identification is completed
-- `modifiers` - list of strings: 
-    - `"crops_simple"`/`"crops_fast"` (default)/`"crops_medium"` - specify the speed & accuracy of the identification
+- `modifiers` - list of strings:
+    - specify the speed & accuracy of the identification with one of the following modifiers:
+        - `"crops_fast"` - default
+        - `"crops_simple"` - faster with lower accuracy
+        - `"crops_medium"` - slower with higher accuracy
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
 - `datetime` - timestamp in seconds (int)
 
