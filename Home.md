@@ -42,10 +42,13 @@ There are two options how to send identification request - synchronously or asyn
 The result is in the JSON format. See the [example response](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result).
 
 ## Usage examples
-- [Python example - synchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/sync_identification_example.py).
-- [Python example - asynchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/async_identification_example.py).
-- [PHP example](https://github.com/Plant-id/Plant-id-API/blob/master/php/sync_identification_example.php)
+- [Python example - synchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/sync_identification_example.py)
+- [Python example - asynchronous](https://github.com/Plant-id/Plant-id-API/blob/master/python/async_identification_example.py)
+- [Java example](https://github.com/Plant-id/Plant-id-API/tree/master/java)
 - [JavaScript example](https://github.com/Plant-id/Plant-id-API/blob/master/javascript/sync_identification_example.html)
+- [node.js example](https://github.com/Plant-id/Plant-id-API/tree/master/node)
+- [PHP example](https://github.com/Plant-id/Plant-id-API/blob/master/php/sync_identification_example.php)
+- [Rust example](https://github.com/Plant-id/Plant-id-API/tree/master/rust/async)
 
 ## Online support
 If you need help, contact us at [support@plant.id](mailto:support@plant.id).
