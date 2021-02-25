@@ -29,7 +29,7 @@ The result in the JSON format contains a list of suggestions of possible plant s
 - `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 - `probability` - certainty level that suggested plant is the one from the photo
 - `confirmed` - confirmation status (bool)
-- `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`)
+- `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`) and license data (`license_name`, `license_url`, `citation`) if citation for representative image is needed.
 
 If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
 
