@@ -56,7 +56,7 @@ You can find this JSON structure in the response of Plant.id API.
 # Disorders
 If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `disorders` list. Here we present a brief description of the categories that may appear in the response, together with recommendations on how to treat them.
 
-## Animalia
+## Animalia 🐛
 ### Description
 Disorders induced by organisms from the Animalia kingdom (usually pests). Pests cause direct damage by feeding on leaves, stems, roots, and other parts of the plant or by inhabiting plant tissues. Pests can also spread bacterial and viral diseases.  
 
@@ -70,7 +70,7 @@ Disorders induced by organisms from the Animalia kingdom (usually pests). Pests 
 - Apply horticultural or insecticidal soap.
 - If necessary, use pesticides.
 
-## Bacteria
+## Bacteria 🦠
 ### Description
 Infectious disorders induced by bacteria. Bacterial infections cause damage to plant tissues. Examples of the symptoms are vascular wilt, necrosis, soft rot, or tumors. Bacterial pathogens enter the plant through wounds. The spread of infection is facilitated by stress conditions, for example, by overwatering. 
 
@@ -84,7 +84,7 @@ Infectious disorders induced by bacteria. Bacterial infections cause damage to p
 - Prevent surface wounds that would permit the entrance of bacteria into the inner tissues.
 - Dispose of the plant if necessary. 
 
-## Fungi
+## Fungi 🍄
 ### Description
 Infectious disorders induced by fungi. Fungal infections are responsible for approximately two-thirds of infectious plant diseases.
 
@@ -95,7 +95,7 @@ Infectious disorders induced by fungi. Fungal infections are responsible for app
 - Remove affected parts of the plant.
 - Use chemical and biological fungicides.
 
-## Abiotic
+## Abiotic ❄️
 ### Description
 Unspecified abiotic disorder other than nutrient, light, or water-related abiotic disorder (those three are in separated categories). Abiotic disorders are not induced by a living organism but suboptimal environmental conditions.
 
@@ -104,7 +104,7 @@ Unspecified abiotic disorder other than nutrient, light, or water-related abioti
 - unsuitable soil pH
 - chemicals toxicity
 
-## Nutrients
+## Nutrients 🥗
 ### Description
 Nutrient-related abiotic disorders are caused by deficiency or toxicity of macronutrients and micronutrients essential for the plant. This can be caused by a suboptimal amount of nutrients in the soil or unsuitable conditions for nutrients uptake. 
 
@@ -115,7 +115,7 @@ Nutrient-related abiotic disorders are caused by deficiency or toxicity of macro
 - Check the soil's pH, moisture level, and temperature. 
 - Apply suitable fertilizer.
 
-## Light
+## Light ☀️
 ### Description
 The light conditions-related abiotic disorder that can be caused by inadequate light intensity or quality. Different plant species differ in light requirements in terms of intensity and type (e.g., direct or indirect light).  
 
@@ -128,7 +128,7 @@ The light conditions-related abiotic disorder that can be caused by inadequate l
 - If the plant is burnt, remove it from the direct sun. 
 - Add an artificial light suitable for plants to compensate for the lack of sunlight. 
 
-## Water
+## Water 💧
 ### Description
 Water-related abiotic disorder. It can be water excess, leading to rotting of the roots or water shortage, causing disrupted nutrient uptake. Inadequate watering also leads to higher susceptibility to infection.
 
