@@ -62,7 +62,15 @@ The result is in the JSON format.
                "url": "https: //storage.googleapis.com/plant_id_images/similar_images/2019_05/images/Taraxacum officinale/d7066da4d2897d9cf9ef2fdcd51afb89.jpg",
                "url_small": "https: //storage.googleapis.com/plant_id_images/similar_images/2019_05/images/Taraxacum officinale/d7066da4d2897d9cf9ef2fdcd51afb89.small.jpg"
             },
-            {"..."}
+            {
+               "id": "632b1c7798823717e1476c4e6c3970da",
+               "similarity": 0.11497044861330177,
+               "url": "https://storage.googleapis.com/plant_id_images/similar_images/20210221.efnB4/images/632/b1c7798823717e1476c4e6c3970da.jpg",
+               "url_small": "https://storage.googleapis.com/plant_id_images/similar_images/20210221.efnB4/images/632/b1c7798823717e1476c4e6c3970da.small.jpg",
+               "citation": "Yann Fichet",
+               "license_name": "CC BY-SA 4.0",
+               "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
          ]
       },
       {"..."}
