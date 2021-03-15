@@ -30,7 +30,7 @@ You receive the following information in the JSON response:
 You can find this JSON structure in the response of Plant.id API.
 ```json
 "health_assessment": {
-    "health_index": 0.05504798889160156,
+    "is_healthy_probabilty": 0.05504798889160156,
     "is_healthy": true,
     "disorders": [
         {
