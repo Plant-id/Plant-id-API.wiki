@@ -25,14 +25,14 @@ You receive the following information in the JSON response:
 - `is_healthy` - boolean value:
     - `true` - the plant in the photo is healthy (other fields in the response are irrelevant)
     - `false` - the plant in the photo has some problem; for further specification, see the "disorders" field
-- `disorders` - list of possible problems with the plant, each contains a problem `name` and its `probability` (1--0)
+- `diseases` - list of possible problems with the plant, each contains a problem `name` and its `probability` (1--0)
 
 You can find this JSON structure in the response of Plant.id API.
 ```json
 "health_assessment": {
     "is_healthy_probabilty": 0.05504798889160156,
     "is_healthy": true,
-    "disorders": [
+    "diseases": [
         {
             "name": "water",
             "probability": 0.4480290710926056
@@ -53,7 +53,7 @@ You can find this JSON structure in the response of Plant.id API.
 }
 ```
 
-# Disorders
+# Diseases
 If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `disorders` list. Here we present a brief description of the categories that may appear in the response, together with recommendations on how to treat them.
 
 ## Animalia 🐛
