@@ -31,7 +31,7 @@ The result in the JSON format contains a list of suggestions of possible plant s
 - `confirmed` - confirmation status (bool)
 - `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`) and license data (`license_name`, `license_url`, `citation`) if citation for representative image is needed.
 
-In addition to species suggestions, a parameter `is_plant_probability` is also available. It expresses the probability if there is a plant in the photo. Can be used, for example, to filter irrelevant photos.
+In addition to species suggestions,  fields `is_plant` and `is_plant_probability` are also available. `is_plant = false` indicates that sent images contain no plant and `is_plant_probability` gives more detailed information and it expresses the probability if there is a plant in the photo. These fields can be used, for example, to filter irrelevant photos.
 
 If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
 
