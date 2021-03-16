@@ -83,6 +83,7 @@ The result is in the JSON format.
    "fail_cause": "None",
    "countable": true,
    "feedback": "None",
+   "is_plant": true,
    "is_plant_probability": 0.9882040947777777
 }
 ```
