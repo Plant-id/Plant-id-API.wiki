@@ -129,7 +129,7 @@ The light conditions-related abiotic disorder that can be caused by inadequate l
 - Add an artificial light suitable for plants to compensate for the lack of sunlight. 
 
 ### Water 💧
-### Description
+#### Description
 Water-related abiotic disorder. It can be water excess, leading to rotting of the roots or water shortage, causing disrupted nutrient uptake. Inadequate watering also leads to higher susceptibility to infection.
 
 #### Examples
