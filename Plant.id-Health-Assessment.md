@@ -96,47 +96,47 @@ Infectious disorders induced by fungi. Fungal infections are responsible for app
 - Use chemical and biological fungicides.
 
 ## Abiotic ❄️
-### Description
-Unspecified abiotic disorder other than nutrient, light, or water-related abiotic disorder (those three are in separated categories). Abiotic disorders are not induced by a living organism but suboptimal environmental conditions.
+#### Description
+Abiotic disorder are not induced by a living organism but suboptimal environmental conditions.
 
-### Examples
+#### Examples
 - frost or heat damage
 - unsuitable soil pH
 - chemicals toxicity
 
-## Nutrients 🥗
-### Description
+### Nutrients 🥗
+#### Description
 Nutrient-related abiotic disorders are caused by deficiency or toxicity of macronutrients and micronutrients essential for the plant. This can be caused by a suboptimal amount of nutrients in the soil or unsuitable conditions for nutrients uptake. 
 
-### Examples
+#### Examples
 - magnesium deficiency
 
-### Recommendations
+#### Recommendations
 - Check the soil's pH, moisture level, and temperature. 
 - Apply suitable fertilizer.
 
-## Light ☀️
-### Description
+### Light ☀️
+#### Description
 The light conditions-related abiotic disorder that can be caused by inadequate light intensity or quality. Different plant species differ in light requirements in terms of intensity and type (e.g., direct or indirect light).  
 
-### Examples
+#### Examples
 - sunburn
 - inadequate lighting
 
-### Recommendations
+#### Recommendations
 - Different species might need different light levels. Move your plant if necessary. 
 - If the plant is burnt, remove it from the direct sun. 
 - Add an artificial light suitable for plants to compensate for the lack of sunlight. 
 
-## Water 💧
+### Water 💧
 ### Description
 Water-related abiotic disorder. It can be water excess, leading to rotting of the roots or water shortage, causing disrupted nutrient uptake. Inadequate watering also leads to higher susceptibility to infection.
 
-### Examples
+#### Examples
 - excessive watering
 - uneven watering
 
-### Recommendations
+#### Recommendations
 - Remove excess water and avoid standing water. Use a container with suitable drainage.
 - Remove the plant from its pot and place it on an absorbent material (e.g., newspaper or towel).
 - You can also remove old soil, check the roots, and prune if rotten.
