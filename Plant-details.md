@@ -57,6 +57,23 @@ Output example:
 }
 ```
 
+Output example for multiple languages (see the parameter `plant_languages`):
+```JSON
+"wiki_description": {
+    "en": {
+        "value": "Taraxacum officinale, the common dandelion (often simply called \"dandelion\"), is a flowering herbaceous perennial plant of the family Asteraceae (Compositae).\nIt can be found growing in temperate regions of the world, in lawns, on roadsides, on disturbed banks and shores of water ways, and other areas with moist soils. T. officinale is considered a weed, especially in lawns and along roadsides, but it is sometimes used as a medical herb and in food preparation. Common dandelion is well known for its yellow flower heads that turn into round balls of silver tufted fruits that disperse in the wind.  These balls are called \"blowballs\" or \"clocks\" in both British and American English.",
+        "citation": "http://en.wikipedia.org/wiki/Taraxacum_officinale",
+        "license_name": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "cs": {
+        "value": "Pampeliška lékařská (Taraxacum officinale auct. non Wigg.), velmi často uváděná pod názvem smetánka lékařská, je běžná rostlina z čeledi hvězdnicovitých. Má nápadné žluté květenství, tzv. úbor, který se posléze mění v plodenství ochmýřených nažek. Pampeliška roste obecně na loukách, u cest a na trávnících, kvete zpravidla od dubna do června a někdy znovu na podzim.",
+        "citation": "https://cs.wikipedia.org/wiki/Pampeliška_lékařská",
+        "license_name": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+```
+
 In English, the 8413 most common plants have a description.
 
 ## Edible parts
