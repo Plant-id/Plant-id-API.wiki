@@ -7,6 +7,18 @@ Some details are language-specific, be sure to set the desired language in the `
 
 Be aware, that **not every plant has all details available**!
 
+**Plant.id API provide following plant details:**
+* [Common names](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#common-names)
+* [Description from Wikipedia](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#description-from-wikipedia)
+* [Edible parts](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#edible-parts)
+* [GBIF species id](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#gbif-species-id)
+* [Propagation methods](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#propagation-methods)
+* [Scientific name](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#scientific-name)
+* [Synonyms](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#synonyms)
+* [Taxonomy](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#taxonomy)
+* [URL](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#url)
+* [Wikipedia images](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#wikipedia-images)
+
 ## Common names
 `"plant_details": ["common_names"]`
 
@@ -18,26 +30,6 @@ Output example:
 ```
 
 In English, the 7561 most common plants have at least one common name.
-
-## URL
-`"plant_details": ["url"]`
-
-The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
-
-Output example:
-```JSON
-"url": "http://en.wikipedia.org/wiki/Taraxacum_officinale"
-```
-
-## Scientific name
-`"plant_details": ["name_authority"]`
-
-The response contains a string with the scientific name of the plant.
-
-Output example:
-```JSON
-"name_authority": "Taraxacum officinale F.H.Wigg."
-```
 
 ## Description from Wikipedia
 
@@ -59,11 +51,98 @@ Output example:
 
 In English, the 8413 most common plants have a description.
 
-## Wikipedia Images 
+## Edible parts
+`"plant_details": ["edible_parts"]`
+
+⚠️ _Plant.id does not guarantee the data correctness and is not responsible for any damage or injury caused by the interpretation of the provided information._
+
+The response contains a list of edible parts of the plant.
+
+Output example:
+```JSON
+"edible_parts": ["fruit", "leaves"]
+```
+
+## GBIF species id
+`"plant_details": ["gbif_id"]`
+
+The response contains the id of the species used at [https://www.gbif.org](https://www.gbif.org). You can use it to retrieve more information about the plant from [GBIF Species API](https://www.gbif.org/developer/species).
+
+Output example:
+```JSON
+"gbif_id": "5394163"
+```
+
+## Propagation methods
+`"plant_details": ["propagation_methods"]`
+
+The response contains a list of propagation methods.
+
+Output example:
+```JSON
+"propagation_methods": ["cuttings", "seeds"]
+```
+
+## Scientific name
+`"plant_details": ["name_authority"]`
+
+The response contains a string with the scientific name of the plant.
+
+Output example:
+```JSON
+"name_authority": "Taraxacum officinale F.H.Wigg."
+```
+
+## Synonyms
+`"plant_details": ["synonyms"]`
+
+The response contains a list of other names of the plant.
+
+Output example:
+```JSON
+"synonyms": [
+    "Taraxacum kok-saghyz",
+    "Taraxacum vulgare",
+    "Taraxacum palustre var. vulgare",
+    "Leontodon taraxacum",
+    "Leontodon vulgare",
+    "Taraxacum almaatense",
+    "Taraxacum dens-leonis",
+    "Taraxacum vulgare"
+]
+```
+
+## Taxonomy
+`"plant_details": ["taxonomy"]`
+
+The response contains a dictionary with the plant taxonomy.
+
+Output example:
+```JSON
+"taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Asterales",
+    "family": "Asteraceae",
+    "genus": "Taraxacum"
+}
+```
+
+## URL
+`"plant_details": ["url"]`
+
+The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
+
+Output example:
+```JSON
+"url": "http://en.wikipedia.org/wiki/Taraxacum_officinale"
+```
+
+## Wikipedia images 
 `"plant_details": ["wiki_image"]`
 
 The response contains a selected representative image.
-
 
 `"plant_details": ["wiki_images"]`
 
@@ -89,50 +168,4 @@ Output example:
     { ... },
     { ... },
 ]
-```
-
-## Taxonomy
-`"plant_details": ["taxonomy"]`
-
-The response contains a dictionary with the plant taxonomy.
-
-Output example:
-```JSON
-"taxonomy": {
-    "kingdom": "Plantae",
-    "phylum": "Tracheophyta",
-    "class": "Magnoliopsida",
-    "order": "Asterales",
-    "family": "Asteraceae",
-    "genus": "Taraxacum"
-}
-```
-
-## Synonyms
-`"plant_details": ["synonyms"]`
-
-The response contains a list of other names of the plant.
-
-Output example:
-```JSON
-"synonyms": [
-    "Taraxacum kok-saghyz",
-    "Taraxacum vulgare",
-    "Taraxacum palustre var. vulgare",
-    "Leontodon taraxacum",
-    "Leontodon vulgare",
-    "Taraxacum almaatense",
-    "Taraxacum dens-leonis",
-    "Taraxacum vulgare"
-]
-```
-
-## GBIF species id
-`"plant_details": ["gbif_id"]`
-
-The response contains the id of the species used at [https://www.gbif.org](https://www.gbif.org). You can use it to retrieve more information about the plant from [GBIF Species API](https://www.gbif.org/developer/species).
-
-Output example:
-```JSON
-"gbif_id": "5394163"
 ```
