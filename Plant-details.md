@@ -29,6 +29,14 @@ Output example:
 "common_names": ["Common dandelion", "Dandelion"]
 ```
 
+Output example for multiple languages (see the parameter `plant_languages`):
+```JSON
+"common_names": {
+    "en": ["Common dandelion", "Dandelion"],
+    "cs": ["smetánka lékařská"]
+}
+```
+
 In English, the 7561 most common plants have at least one common name.
 
 ## Description from Wikipedia
@@ -137,6 +145,15 @@ The response contains a string with the link to the page with the plant profile 
 Output example:
 ```JSON
 "url": "http://en.wikipedia.org/wiki/Taraxacum_officinale"
+```
+
+Output example for multiple languages (see the parameter `plant_languages`):
+```JSON
+"url": {
+    "en": "http://en.wikipedia.org/wiki/Taraxacum_officinale",
+    "cs": "https://cs.wikipedia.org/wiki/Pampeliška_lékařská",
+    "global": "http://www.plantsoftheworldonline.org/taxon/urn:lsid:ipni.org:names:254151-1"
+}
 ```
 
 ## Wikipedia images 
