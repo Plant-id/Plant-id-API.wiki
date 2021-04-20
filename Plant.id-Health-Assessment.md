@@ -32,21 +32,21 @@ You can find this JSON structure in the response of Plant.id API.
 "health_assessment": {
     "is_healthy_probabilty": 0.05504798889160156,
     "is_healthy": true,
-    "diseases": [
+    "diseases_simple": [
         {
-            "name": "water",
+            "name": "Water",
             "probability": 0.4480290710926056
         },
         {
-            "name": "abiotic",
+            "name": "Abiotic",
             "probability": 0.21537767350673676
         },
         {
-            "name": "fungi",
+            "name": "Fungi",
             "probability": 0.1354503035545349
         },
         {
-            "name": "animalia",
+            "name": "Animalia",
             "probability": 0.10875249654054642
         }
     ]
