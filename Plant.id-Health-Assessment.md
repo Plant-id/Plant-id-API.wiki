@@ -22,46 +22,87 @@ requests.post(
 
 # Response
 You receive the following information in the JSON response:
+- `is_healthy_probability` - probability whether the plant is healthy or not (the threshold may change, consider using `is_healthy` field instead)
 - `is_healthy` - boolean value:
     - `true` - the plant in the photo is healthy (other fields in the response are irrelevant)
-    - `false` - the plant in the photo has some problem; for further specification, see the "disorders" field
-- `diseases` - list of possible problems with the plant, each contains a problem `name` and its `probability` (1--0)
+    - `false` - the plant in the photo has some problem; for further specification, see the `diseases` field
+- `diseases` - list of dictionaries with possible problems with the plant, each dictionary contains following keys:
+    - `classification` - list with parental classes in the hierarchy of the problem, sorted from the most general to the most specific (for example: `["Animalia", "Arachnida"]`)
+    - `name` - name of the problem (for example `Tetranychidae`)
+    - `probability` - probability that the plant in the photo suffers from the given disorder (1--0)
+- `diseases_simple` - disease evaluation of the main categories (does not include specific problems, only the general category) - list of dictionaries with following keys
+    - `name` - name of the problem
+    - `probability` - probability that the plant in the photo suffers from the given disorder (1--0)
 
 You can find this JSON structure in the response of Plant.id API.
 ```json
 "health_assessment": {
-    "is_healthy_probabilty": 0.05504798889160156,
-    "is_healthy": true,
-    "diseases_simple": [
-        {
-            "name": "Water",
-            "probability": 0.4480290710926056
-        },
-        {
-            "name": "Abiotic",
-            "probability": 0.21537767350673676
-        },
-        {
-            "name": "Fungi",
-            "probability": 0.1354503035545349
-        },
-        {
+      "is_healthy_probability": 0.08732191813746399,
+      "is_healthy": false,
+      "diseases": [
+         {
+            "classification": [],
             "name": "Animalia",
-            "probability": 0.10875249654054642
-        }
-    ]
+            "probability": 0.9338500755999999
+         },
+         {
+            "classification": ["Animalia"],
+            "name": "Insecta",
+            "probability": 0.8415332551999999
+         },
+         {
+            "classification": ["Animalia", "Insecta"],
+            "name": "Hemiptera",
+            "probability": 0.595081696
+         },
+         {
+            "classification": ["Animalia", "Insecta", "Hemiptera", "Sternorrhyncha"],
+            "name": "Coccoidea",
+            "probability": 0.5835658941999999
+         },
+         {
+            "classification": [ "Animalia", "Insecta"],
+            "name": "Thysanoptera",
+            "probability": 0.042967240306
+         },
+         {
+            "classification": ["Animalia", "Insecta"],
+            "name": "Impact of sap-sucking insect",
+            "probability": 0.036413785322
+         },
+      ],
+      "diseases_simple": [
+         {
+            "name": "Animalia",
+            "probability": 0.9338500755999999
+         }
+      ]
 }
 ```
 
 # Diseases
-If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `disorders` list. Here we present a brief description of the categories that may appear in the response, together with recommendations on how to treat them.
+If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `diseases` list. Here we present a brief description of the main categories that may appear in the response, together with recommendations on how to treat them.
+
+## Abiotic ☀️
+#### Description
+Abiotic disorder are not induced by a living organism but suboptimal environmental conditions like temperature, nutrients or watering. 
+
+#### Examples
+- Magnesium deficiency
+- Root rot
+- Water deficiency
+
+#### Recommendations
+- Apply suitable fertilizer.
+- Different species might need different light levels. Move your plant if necessary. 
+- Check the watering requirements of your plant and set watering reminders.
 
 ## Animalia 🐛
 ### Description
 Disorders induced by organisms from the Animalia kingdom (usually pests). Pests cause direct damage by feeding on leaves, stems, roots, and other parts of the plant or by inhabiting plant tissues. Pests can also spread bacterial and viral diseases.  
 
 ### Examples
-- *Aphididae* - soft-bodied Hemipterans that cause direct damage to plants and act as vectors of plant viruses
+- *Aphididae*
 
 ### Recommendations
 - Isolate the infested plant.
@@ -75,7 +116,7 @@ Disorders induced by organisms from the Animalia kingdom (usually pests). Pests 
 Infectious disorders induced by bacteria. Bacterial infections cause damage to plant tissues. Examples of the symptoms are vascular wilt, necrosis, soft rot, or tumors. Bacterial pathogens enter the plant through wounds. The spread of infection is facilitated by stress conditions, for example, by overwatering. 
 
 ### Examples
-- *Xanthomonas axonopodis citri* - a rod-shaped bacterium causing citrus canker
+- *Bacterial leaf spot*
 
 ### Recommendations
 - Put the infected plant in quarantine to prevent the disease from spreading.
@@ -84,60 +125,31 @@ Infectious disorders induced by bacteria. Bacterial infections cause damage to p
 - Prevent surface wounds that would permit the entrance of bacteria into the inner tissues.
 - Dispose of the plant if necessary. 
 
+## Canker 🟤
+Cankers are areas of dead tissue infected by bacterial or fungal disease, caused by a variety of pathogens. Cankers vary in size and shape and usually appear on bark as localized, sunken lesions.
+
+## Chromista 🦠
+Kingdom Chromista includes many different plant pathogens such as Phytophthora and Pythium.
+
+### Example
+- *Phytophthora*
+
 ## Fungi 🍄
 ### Description
 Infectious disorders induced by fungi. Fungal infections are responsible for approximately two-thirds of infectious plant diseases.
 
 ### Examples
-- *Sawadaea tulasnei* - a form of powdery mildew is a species of fungus in the family Erysiphaceae
+- *Powdery mildew*
 
 ### Recommendations
 - Remove affected parts of the plant.
 - Use chemical and biological fungicides.
 
-## Abiotic ❄️
-#### Description
-Abiotic disorder are not induced by a living organism but suboptimal environmental conditions.
+## Senescence 💀
+Senescence is a process of aging of the plant that can occur due to physiological aging or environmental stress.
 
-#### Examples
-- frost or heat damage
-- unsuitable soil pH
-- chemicals toxicity
+## Viruses 🦠
+Viral diseases are infectious disorders caused by small intracellular parasites, which need host cells to survive. Some viruses are serious plant pathogens such as pepper mild mottle virus or tobacco mosaic virus.
 
-### Nutrients 🥗
-#### Description
-Nutrient-related abiotic disorders are caused by deficiency or toxicity of macronutrients and micronutrients essential for the plant. This can be caused by a suboptimal amount of nutrients in the soil or unsuitable conditions for nutrients uptake. 
-
-#### Examples
-- magnesium deficiency
-
-#### Recommendations
-- Check the soil's pH, moisture level, and temperature. 
-- Apply suitable fertilizer.
-
-### Light ☀️
-#### Description
-The light conditions-related abiotic disorder that can be caused by inadequate light intensity or quality. Different plant species differ in light requirements in terms of intensity and type (e.g., direct or indirect light).  
-
-#### Examples
-- sunburn
-- inadequate lighting
-
-#### Recommendations
-- Different species might need different light levels. Move your plant if necessary. 
-- If the plant is burnt, remove it from the direct sun. 
-- Add an artificial light suitable for plants to compensate for the lack of sunlight. 
-
-### Water 💧
-#### Description
-Water-related abiotic disorder. It can be water excess, leading to rotting of the roots or water shortage, causing disrupted nutrient uptake. Inadequate watering also leads to higher susceptibility to infection.
-
-#### Examples
-- excessive watering
-- uneven watering
-
-#### Recommendations
-- Remove excess water and avoid standing water. Use a container with suitable drainage.
-- Remove the plant from its pot and place it on an absorbent material (e.g., newspaper or towel).
-- You can also remove old soil, check the roots, and prune if rotten.
-- Check the watering requirements of your plant and set watering reminders.
+### Example
+- *Mosaic virus*
