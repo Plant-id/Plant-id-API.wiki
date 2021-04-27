@@ -1,4 +1,4 @@
-ℹ️ *This is an **alpha version!***
+ℹ️ *This is an **beta version!***
 
 Plant health assessment is a feature of Plant.id API. Apart from the plant species identification, the API can provide information about the plant's health and identify specific problems.
 
