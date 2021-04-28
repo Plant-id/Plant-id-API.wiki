@@ -12,7 +12,7 @@ requests.post(
     "https://api.plant.id/v2/identify",
     json={
         "images": images,
-        "modifiers": ["similar_images", "health_all"],
+        "modifiers": ["similar_images", "health_all"],    # or "health_auto"
         "plant_details": ["common_names", "url", "wiki_description", "taxonomy"]},
     headers={
         "Content-Type": "application/json",
