@@ -5,14 +5,19 @@ Plant health assessment is a feature of Plant.id API. Apart from the plant speci
 ⚠️ *Plant.id Health Assessment is not a standard feature of Plant.id API. If you want to use it, please ask business@plant.id to enable this feature for you.*
 
 # Request
-To get plant health information, be sure to include the modifier `"health_all"` in your identification request. If you want to get plant health information only in case the plant is not healthy, use the modifier `"health_auto"`.
+To get plant health information, be sure to include one of the following modifiers in your identification request:
+* `"heath_probability"` - get only `is_healthy_probability` and `is_healthy` in response (see bellow)
+* `"health_all"` - get plant health information (costs additional identification credit)
+* `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
 
 ```python
 requests.post(
     "https://api.plant.id/v2/identify",
     json={
         "images": images,
-        "modifiers": ["similar_images", "health_all"],    # or "health_auto"
+        "modifiers": ["health_all"],
+        # "modifiers": ["health_auto"],
+        # "modifiers": ["heath_probability"],
         "plant_details": ["common_names", "url", "wiki_description", "taxonomy"]},
     headers={
         "Content-Type": "application/json",
