@@ -16,7 +16,6 @@ The POST requests usually contain your data in following format:
 ```
 In this format images are decoded as base64 strings. As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
 
-
 ## Authentication
 
 For authentication you need personal `api_key` ([request one here](https://web.plant.id/api-access-request/)).
@@ -38,6 +37,13 @@ There are two options how to send identification request - synchronously or asyn
 
 [(Un)confirm suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
+## Features
+[Plant Details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
+
+[Similar Images](https://web.plant.id/faq/#what_is_similar_image_feature)
+
+[Health Assessment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+
 ## API response example
 The result is in the JSON format. See the [example response](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result).
 
@@ -51,6 +57,8 @@ The result is in the JSON format. See the [example response](https://github.com/
 - [Rust example](https://github.com/Plant-id/Plant-id-API/tree/master/rust/async)
 
 ## Online support
+See our [FAQ](https://web.plant.id/faq/).
+
 If you need help, contact us at [support@plant.id](mailto:support@plant.id).
 
 ---
