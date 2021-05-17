@@ -18,7 +18,13 @@
 
 ---
 
-[Plant details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
+[Plant Details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
+
+[Similar Images](https://web.plant.id/faq/#what_is_similar_image_feature)
+
+[Health Assessment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+
+---
 
 [Response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result)
 
