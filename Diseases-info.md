@@ -27,6 +27,7 @@ Example:
          "Animalia",
          "Arachnida"
       ]
-   }
+   },
+   ...
 }
 ```
