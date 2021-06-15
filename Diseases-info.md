@@ -23,6 +23,7 @@ Example:
       "parents": [
          "Animalia"
       ],
+      "url": "https://en.wikipedia.org/wiki/Spider_mite",
       "classification": [
          "Animalia",
          "Arachnida"
