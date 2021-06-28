@@ -26,6 +26,8 @@ Optional parameters:
 - `plant_languages` - list of up to 3 language codes ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (do not combine with the parameter `plant_language`) When used the respective fields in the response will turn into dictionaries with the language code as a key.
 - `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available strings](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
+See the request examples in different programming languages in [our repository](https://github.com/Plant-id/Plant-id-API).
+
 ### Response
 The result in the JSON format contains a list of suggestions of possible plant species or genuses (taxons). Each suggestion contains:
 - `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
