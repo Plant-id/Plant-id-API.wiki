@@ -17,9 +17,10 @@ Optional parameters:
         - `"crops_simple"` - faster with lower accuracy
         - `"crops_medium"` - slower with higher accuracy
     - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
-    - `"health_all"` - get plant health assessment (costs 1 extra credit), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
-    - `"health_auto"` - get plant health assessment only if the plant is not healthy (costs 1 extra credit when the plant is not healthy), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
-    - `"health_probability"` - get probability (both % and bool) whether the plant looks healthy, more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+    - get [Plant Health Assessment info](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment):
+        - `"health_all"` - get plant health assessment (costs 1 extra credit), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+        - `"health_auto"` - get plant health assessment only if the plant is not healthy (costs 1 extra credit when the plant is not healthy), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+        - `"health_probability"` - get probability (both % and bool) whether the plant looks healthy, more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
 - `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (default `"en"`)
