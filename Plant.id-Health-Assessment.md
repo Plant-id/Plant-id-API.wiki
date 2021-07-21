@@ -2,8 +2,6 @@
 
 Plant health assessment is a feature of Plant.id API. Apart from the plant species identification, the API can provide information about the plant's health and identify specific problems.
 
-⚠️ *Plant.id Health Assessment is not a standard feature of Plant.id API. If you want to use it, please ask business@plant.id to enable this feature for you.*
-
 # Request
 To get plant health information, be sure to include one of the following modifiers in your identification request:
 * `"heath_probability"` - get only `is_healthy_probability` and `is_healthy` in response (see bellow)
