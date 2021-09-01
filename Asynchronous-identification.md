@@ -8,20 +8,11 @@ Required parameters:
 - **`images`** - **a list** of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
 
 Optional parameters:
-- `custom_id` - identifier you can set for your purpose (int)
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
+- `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content, health assessment etc.), see [the list of available modifiers](https://github.com/Plant-id/Plant-id-API/wiki/Modifiers)
 - `callback_url` - URL where we POST results after identification is completed
-- `modifiers` - list of strings:
-    - specify the speed & accuracy of the identification with one of the following modifiers:
-        - `"crops_fast"` - default
-        - `"crops_simple"` - faster with lower accuracy
-        - `"crops_medium"` - slower with higher accuracy
-    - `"similar_images"` - allow displaying of similar images -> **If you want to get similar images in the response, you must include item `similar_images` here.**
-    - get [Plant Health Assessment info](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment):
-        - `"health_all"` - get plant health assessment (costs 1 extra credit), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
-        - `"health_auto"` - get plant health assessment only if the plant is not healthy (costs 1 extra credit when the plant is not healthy), more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
-        - `"health_probability"` - get probability (both % and bool) whether the plant looks healthy, more info about [Health Assesment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+- `custom_id` - identifier you can set for your purpose (int)
 - `datetime` - timestamp in seconds (int)
 
 ### Response
