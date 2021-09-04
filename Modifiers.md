@@ -1,4 +1,4 @@
-The list of all available modifiers of Plant.id API. Modifiers are string values is the list called modifiers which is a request parameter.
+The list of all available modifiers of Plant.id API. Modifiers are string values is the list called `modifiers` which is a request parameter.
 
 Example:
 
