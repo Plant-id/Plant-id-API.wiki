@@ -20,7 +20,9 @@
 
 [Plant Details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
 
-[Similar Images](https://web.plant.id/faq/#what_is_similar_image_feature)
+[Modifiers](https://github.com/Plant-id/Plant-id-API/wiki/Modifiers)
+
+[Similar Images](https://github.com/Plant-id/Plant-id-API/wiki/Modifiers#similar-images)
 
 [Health Assessment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
 
