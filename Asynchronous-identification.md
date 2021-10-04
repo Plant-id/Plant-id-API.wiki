@@ -45,7 +45,7 @@ In addition to species suggestions, a parameter `is_plant_probability` is also a
 
 If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
 
-See the **[response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result).**
+See the **[JSON response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result).**
 
 ## Get multiple identifications result
 
