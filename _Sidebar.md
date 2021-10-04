@@ -28,7 +28,7 @@
 
 ---
 
-[JSON response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result)
+[Response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result)
 
 ---
 
