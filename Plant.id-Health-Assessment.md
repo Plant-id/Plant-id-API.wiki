@@ -90,6 +90,8 @@ If the plant is not healthy (`is_healthy` is `false`), the problems are listed i
 #### Description
 Abiotic disorder are not induced by a living organism but suboptimal environmental conditions like temperature, nutrients or watering. 
 
+In this category the API can identify 39 different fungal diseases.
+
 #### Examples
 - Magnesium deficiency
 - Root rot
@@ -102,7 +104,9 @@ Abiotic disorder are not induced by a living organism but suboptimal environment
 
 ## Animalia 🐛
 ### Description
-Disorders induced by organisms from the Animalia kingdom (usually pests). Pests cause direct damage by feeding on leaves, stems, roots, and other parts of the plant or by inhabiting plant tissues. Pests can also spread bacterial and viral diseases.  
+Disorders induced by organisms from the Animalia kingdom (usually pests). Pests cause direct damage by feeding on leaves, stems, roots, and other parts of the plant or by inhabiting plant tissues. Pests can also spread bacterial and viral diseases.
+
+In this category the API can identify 14 different pest species.
 
 ### Examples
 - *Aphididae*
@@ -116,7 +120,9 @@ Disorders induced by organisms from the Animalia kingdom (usually pests). Pests 
 
 ## Bacteria 🦠
 ### Description
-Infectious disorders induced by bacteria. Bacterial infections cause damage to plant tissues. Examples of the symptoms are vascular wilt, necrosis, soft rot, or tumors. Bacterial pathogens enter the plant through wounds. The spread of infection is facilitated by stress conditions, for example, by overwatering. 
+Infectious disorders induced by bacteria. Bacterial infections cause damage to plant tissues. Examples of the symptoms are vascular wilt, necrosis, soft rot, or tumors. Bacterial pathogens enter the plant through wounds. The spread of infection is facilitated by stress conditions, for example, by overwatering.
+
+In this category the API can identify 6 different bacterial diseases.
 
 ### Examples
 - *Bacterial leaf spot*
@@ -141,6 +147,8 @@ Kingdom Chromista includes many different plant pathogens such as Phytophthora a
 ### Description
 Infectious disorders induced by fungi. Fungal infections are responsible for approximately two-thirds of infectious plant diseases.
 
+In this category the API can identify 39 different fungal diseases.
+
 ### Examples
 - *Powdery mildew*
 
@@ -153,6 +161,8 @@ Senescence is a process of aging of the plant that can occur due to physiologica
 
 ## Viruses 🦠
 Viral diseases are infectious disorders caused by small intracellular parasites, which need host cells to survive. Some viruses are serious plant pathogens such as pepper mild mottle virus or tobacco mosaic virus.
+
+In this category the API can identify 7 different viruses.
 
 ### Example
 - *Mosaic virus*
