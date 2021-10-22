@@ -4,7 +4,7 @@ Plant health assessment is a feature of Plant.id API. Apart from the plant speci
 
 # Request
 To get plant health information, be sure to include one of the following modifiers in your identification request:
-* `"heath_probability"` - get only `is_healthy_probability` and `is_healthy` in response (see bellow)
+* `"health_probability"` - get only `is_healthy_probability` and `is_healthy` in response (see bellow)
 * `"health_all"` - get plant health information (costs additional identification credit)
 * `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
 
