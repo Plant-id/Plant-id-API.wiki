@@ -33,9 +33,11 @@ You receive the following information in the JSON response:
     - `true` - the plant in the photo is healthy (other fields in the response are irrelevant)
     - `false` - the plant in the photo has some problem; for further specification, see the `diseases` field
 - `diseases` - list of dictionaries with possible problems with the plant, each dictionary contains the following keys:
-    - `classification` - list with parental classes in the hierarchy of the problem, sorted from the most general to the most specific (for example: `["Animalia", "Arachnida"]`)
+    - `classification` - 💀 deprecated, use [classification in the Disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details) instead
+    - `entity_id` - unique identifier of the disease
     - `name` - the name of the problem (for example `Tetranychidae`)
     - `probability` - probability that the plant in the photo suffers from the given disorder (1--0)
+    - `disease_details` - info you requested (if available), see [`disease_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `diseases_simple` - disease evaluation of the main categories (does not include specific problems, only the general category) - list of dictionaries with the following keys
     - `name` - the name of the problem
     - `probability` - probability that the plant in the photo suffers from the given disorder (1--0)
