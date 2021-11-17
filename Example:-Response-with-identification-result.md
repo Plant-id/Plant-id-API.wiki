@@ -236,48 +236,60 @@ The result is in the JSON format.
    "feedback":null,
    "is_plant_probability":0.9976788443333332,
    "is_plant":true,
-   "health_assessment": {
-      "is_healthy_probability": 0.08732191813746399,
-      "is_healthy": false,
-      "diseases": [
+   "health_assessment":{
+      "is_healthy_probability":0.00021094099999996452,
+      "is_healthy":false,
+      "diseases":[
          {
-            "classification": [],
-            "name": "Animalia",
-            "probability": 0.9338500755999999
+            "classification":[],
+            "entity_id":456,
+            "name":"Abiotic",
+            "probability":0.6114354365801562,
+            "disease_details":{
+               "common_names":["abiotic disorder", "physiological plant disorder"
+               ],
+               "url":"https://en.wikipedia.org/wiki/Physiological_plant_disorder",
+               "description":"Abiotic disorders are not induced by living organisms but by unsuitable environmental conditions, such as drought stress, freeze injury, nutrient deficiency, or improper watering or planting conditions.",
+               "classification":[],
+               "name":"abiotic"
+            }
          },
          {
-            "classification": ["Animalia"],
-            "name": "Insecta",
-            "probability": 0.8415332551999999
+            "classification":["Abiotic", "Water-related issue"],
+            "entity_id":907,
+            "name":"Water deficiency",
+            "probability":0.5361948279537979,
+            "disease_details":{
+               "common_names":["drought"],
+               "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/drought.aspx",
+               "description":"Water deficiency is similar in its symptoms to over-watering and it is important to identify the cause. Symptoms include slow growth, wilting, discolored leaves and flowers, burning on edges of leaves. The affected plant can also suffer from disrupted nutrient uptake.",
+               "classification":["abiotic", "water-related issue"],
+               "name":"water deficiency"
+            }
          },
          {
-            "classification": ["Animalia", "Insecta"],
-            "name": "Hemiptera",
-            "probability": 0.595081696
+            "classification":["Abiotic"],
+            "entity_id":941,
+            "name":"Water-related issue",
+            "probability":0.4993904997761782,
+            "disease_details":{
+               "common_names":null,
+               "url":"https://en.wikipedia.org/wiki/Houseplant_care#Water_requirement",
+               "description":"Water-related abiotic issues refer to abiotic stresses caused by inadequate watering, including water excess, uneven watering, and water deficiency.",
+               "classification":["abiotic"],
+               "name":"water-related issue"
+            }
          },
-         {
-            "classification": ["Animalia", "Insecta", "Hemiptera", "Sternorrhyncha"],
-            "name": "Coccoidea",
-            "probability": 0.5835658941999999
-         },
-         {
-            "classification": [],
-            "name": "Abiotic",
-            "probability": 0.042967240306
-         },
-         {
-            "classification": ["Abiotic"],
-            "name": "Pesticide damage",
-            "probability": 0.036413785322
-         },
+
+         }
       ],
       "diseases_simple": [
          {
-            "name": "Animalia",
+            "name": "Abiotic",
             "probability": 0.9338500755999999
          },
          {
-            "name": "Abiotic",
+            "name": "Animalia",
             "probability": 0.042967240306
          }
       ]
