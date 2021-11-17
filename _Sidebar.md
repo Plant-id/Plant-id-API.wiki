@@ -1,35 +1,37 @@
-[HOME](https://github.com/Plant-id/Plant-id-API/wiki)
+[HOME](https://github.com/flowerchecker/Plant-id-API/wiki)
 
 ---
 
-[Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication)
+[Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication)
 
 ---
 
-[Synchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Synchronous-identification)
+[Synchronous identification](https://github.com/flowerchecker/Plant-id-API/wiki/Synchronous-identification)
 
-[Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
+[Asynchronous identification](https://github.com/flowerchecker/Plant-id-API/wiki/Asynchronous-identification)
 
-[Usage info](https://github.com/Plant-id/Plant-id-API/wiki/Usage-info)
+[Usage info](https://github.com/flowerchecker/Plant-id-API/wiki/Usage-info)
 
-[Delete identification](https://github.com/Plant-id/Plant-id-API/wiki/Delete-identification)
+[Delete identification](https://github.com/flowerchecker/Plant-id-API/wiki/Delete-identification)
 
-[(Un)confirm suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
-
----
-
-[Plant Details](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details)
-
-[Modifiers](https://github.com/Plant-id/Plant-id-API/wiki/Modifiers)
-
-[Similar Images](https://github.com/Plant-id/Plant-id-API/wiki/Modifiers#similar-images)
-
-[Health Assessment](https://github.com/Plant-id/Plant-id-API/wiki/Plant.id-Health-Assessment)
+[(Un)confirm suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
 ---
 
-[Response example](https://github.com/Plant-id/Plant-id-API/wiki/Example:-Response-with-identification-result)
+[Plant Details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
+
+[Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
+
+[Similar Images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images)
+
+[Health Assessment](https://github.com/flowerchecker/Plant-id-API/wiki/Plant.id-Health-Assessment)
+
+[Disease Details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 
 ---
 
-[API v1 documentation \[DEPRECATED\]](https://github.com/Plant-id/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
+[Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result)
+
+---
+
+[API v1 documentation \[DEPRECATED\]](https://github.com/flowerchecker/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
