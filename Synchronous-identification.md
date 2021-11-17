@@ -26,7 +26,7 @@ The result in the JSON format contains a list of suggestions of possible plant s
 - `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
 - `plant_name` - the name of the plant in our database
 - `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
-- `disease_details` - info you requested (if available), see [`disease_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
+- 🆕 `disease_details` - info you requested (if available), see [`disease_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `probability` - certainty level that suggested plant is the one from the photo
 - `confirmed` - confirmation status (bool)
 - `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), the list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`) and license data (`license_name`, `license_url`, `citation`) if citation for the representative image is needed.
