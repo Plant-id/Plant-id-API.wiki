@@ -1,0 +1,56 @@
+There is a list of additional information about plant diseases you can get in the response of the `\identify` or `\get_identification_result` request.
+To get specific information, include strings listed below in the list of `disease_details` parameter.
+
+So if you want to get, for example, *common names*, *description* and *URL* of the suggested plant diseases, this should be in your request: `"disease_details": ["common_names", "url", "description"]`.
+
+All provided details will be in English. If you are interested in another specific language, let us know at [support@plant.id](mailto:support@plant.id).
+
+Be aware, that **not every disease has all details available**!
+
+**Plant.id API provide following plant details:**
+* [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#common-names)
+* [Classification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#classification)
+* [Description](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#description-from-wikipedia)
+* [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#url)
+
+## Common names
+`"disease_details": ["common_names"]`
+
+The response contains a list of strings with common names of the disease.
+
+Output example:
+```JSON
+"common_names": ["abiotic disorder", "physiological plant disorder"],
+```
+
+## Classification
+`"disease_details": ["classification"]`
+
+The response contains a list of strings with parent categories of the disease.
+
+Output example:
+```JSON
+"classification": ["Abiotic", "nutrient-related issue"]
+```
+
+## Description
+
+`"disease_details": ["wiki_description"]`
+
+The response contains a string with the disease description.
+
+Output example:
+```JSON
+"description": "Abiotic disorders are not induced by living organisms but by unsuitable environmental conditions, such as drought stress, freeze injury, nutrient deficiency, or improper watering or planting conditions."
+```
+
+
+## URL
+`"disease_details": ["url"]`
+
+The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
+
+Output example:
+```JSON
+"url": "https://en.wikipedia.org/wiki/Physiological_plant_disorder"
+```
