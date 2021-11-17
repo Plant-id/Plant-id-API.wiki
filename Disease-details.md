@@ -26,11 +26,11 @@ Output example:
 ## Classification
 `"disease_details": ["classification"]`
 
-The response contains a list of strings with parent categories of the disease.
+The response contains a list of strings with parental classes in the hierarchy of the problem, sorted from the most general to the most specific.
 
 Output example:
 ```JSON
-"classification": ["Abiotic", "nutrient-related issue"]
+"classification": ["Animalia", "Arachnida"]
 ```
 
 ## Description
