@@ -4,6 +4,9 @@
 Send plant photos to our back end, wait for identification, and return the result.
 
 ### Request
+Request method:
+- POST
+
 Required parameters:
 - **`images`** - **a list** of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
 
