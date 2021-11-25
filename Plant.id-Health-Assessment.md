@@ -3,7 +3,7 @@
 Plant health assessment is a feature of Plant.id API. Apart from plant species identification, the API can provide information about the plant's health and identify specific problems.
 
 # Request
-To get plant health information, be sure to include one of the following modifiers in your identification request:
+To get plant health information, be sure to include one of the following modifiers in your [identification request](https://github.com/flowerchecker/Plant-id-API/wiki/Synchronous-identification):
 * `"health_probability"` - get only `is_healthy_probability` and `is_healthy` in response (see below)
 * `"health_all"` - get plant health information (costs additional identification credit)
 * `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
