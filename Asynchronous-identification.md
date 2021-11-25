@@ -4,6 +4,9 @@
 Send photos for identification and retrieve the result later with another request.
 
 ### Request
+Request method:
+- POST
+
 Required parameters:
 - **`images`** - **a list** of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
 
@@ -26,6 +29,8 @@ Optional parameters:
 Check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and return its result.
 
 ### Request
+Request method:
+- POST
 
 Optional parameters:
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for `plant_details` (default `"en"`)
@@ -54,6 +59,9 @@ See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/
 ```https://api.plant.id/v2/get_identification_result/multiple```
 
 Get results of more identifications at once.
+
+Request method:
+- POST
 
 Specify at least one of the following parameters:
 - `ids` - list of ids provided by the identification response
