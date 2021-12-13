@@ -1,6 +1,6 @@
 ℹ️ *This is a **beta version!***
 
-Plant health assessment is a feature of Plant.id API. Apart from plant species identification, the API can provide information about the plant's health and identify specific problems.
+[Plant.id Health Assessment](https://web.plant.id/plant-health-assessment/) is a feature of Plant.id API. Plant diseases identification API provides information about the plant's health and identifies specific problems.
 
 # Request
 To get plant health information, be sure to include one of the following modifiers in your [identification request](https://github.com/flowerchecker/Plant-id-API/wiki/Synchronous-identification):
