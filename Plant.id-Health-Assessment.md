@@ -8,7 +8,7 @@ To get plant health information, be sure to include one of the following modifie
 * `"health_all"` - get plant health information (costs additional identification credit)
 * `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
 
-🆕 To get additional information about the suggested diseases (like disease description), specify the required info the following parameter in your request:
+🆕 To get additional information about the suggested diseases (like disease description), specify the required info in the following parameter in your request:
 * `diseases_info` - list of strings, see the details in the [disease info specification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details).
 
 ```python
