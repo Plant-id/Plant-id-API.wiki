@@ -88,6 +88,8 @@ Output example:
 "edible_parts": ["fruit", "leaves"]
 ```
 
+Possible values: `bulb`, `flowers`, `frond`, `fruit`, `gum`, `leaves`, `lichen`, `mushroom`, `nectar`, `nuts`, `seaweed`, `seeds`, `shoots`, `stems`, `tubers`
+
 ## GBIF species id
 `"plant_details": ["gbif_id"]`
 
@@ -107,6 +109,8 @@ Output example:
 ```JSON
 "propagation_methods": ["cuttings", "seeds"]
 ```
+
+Possible values: `cuttings`, `division`, `grafting`, `seeds`, `spores`, `suckers`
 
 ## Scientific name
 `"plant_details": ["name_authority"]`
