@@ -110,7 +110,18 @@ Output example:
 "propagation_methods": ["cuttings", "seeds"]
 ```
 
-Possible values: `cuttings`, `division`, `grafting`, `seeds`, `spores`, `suckers`
+Possible values:
+* `cuttings` - A piece of the stem or root is cut with clean scissors or a knife and placed in water or a suitable medium (e.g. soil). The cutting later produces new roots or stems and can be placed in soil. Example: _Azalea_, _Ficus_, _Hibiscus_, _Tradescantia_
+
+* `division` - The whole plant is divided into two or more parts and potted. This method is typically used in gardening and horticulture. Example: _Asters_, _Chlorophytum_, garlic, chives, _Nephrolepis exaltata_.
+
+* `grafting` - Parts from different plants are joined together. After the point of joining heals, the plant grows as one plant. Grafting is usually done during winter and early spring. Example: apple, rose, citrus, pear.
+
+* `seeds` - Most plants can be grown from seeds using various sewing methods. Usually, seeds (purchased or gathered from the plant) are sewn directly into a medium (e.g. soil). (Example: _Ficus_, chamomile, rose)
+
+* `spores` - Ferns, Fungi, and Mosses produce spores (unlike flowering plants producing seeds), which can be used for propagation. Spores (gathered or purchased) are sewn into medium (e.g soil or compost). Example: ferns such as _Nephrolepis exaltata_ or _Dicksonia antarctica_.
+
+* `suckers` - Some plants produce new shoots or suckers from their roots. These shoots can be removed with roots and potted. Example: blackberries, strawberries, lilac.
 
 ## Scientific name
 `"plant_details": ["name_authority"]`
