@@ -1,5 +1,5 @@
 There is a list of additional information about plant diseases you can get in the response of the `\identify` or `\get_identification_result` request.
-To get specific information, include strings listed below in the list of `disease_details` parameter.
+To get specific information, include strings listed below in the list of `disease_details` parameters.
 
 So if you want to get, for example, *common names*, *description* and *URL* of the suggested plant diseases, this should be in your request: `"disease_details": ["common_names", "url", "description"]`.
 
@@ -11,6 +11,7 @@ Be aware, that **not every disease has all details available**!
 * [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#common-names)
 * [Classification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#classification)
 * [Description](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#description-from-wikipedia)
+* [Treatment](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#treatment) 🆕
 * [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#url)
 
 ## Common names
@@ -34,7 +35,6 @@ Output example:
 ```
 
 ## Description
-
 `"disease_details": ["wiki_description"]`
 
 The response contains a string with the disease description.
@@ -44,6 +44,33 @@ Output example:
 "description": "Abiotic disorders are not induced by living organisms but by unsuitable environmental conditions, such as drought stress, freeze injury, nutrient deficiency, or improper watering or planting conditions."
 ```
 
+## Treatment
+`"disease_details": ["treatment"]`
+
+The response contains a JSON structure with the biological treatments, chemical treatments, and prevention for every disease suggestion. 
+
+There is data for every disease in our database, but sometimes there are just no possible treatments, there is always at least one tip in the prevention category.
+
+Output example:
+```JSON
+"treatment":{
+    "biological":[
+         "If possible ...",
+         "Apply ecological..."
+         ],
+     "chemical":[
+         "If necessary, apply..."
+         ],
+     "prevention":[
+         "Use resistant species...",
+         "Avoid...",
+         "Improve...",
+         "Avoid prolonged wetting...",
+         "Rotate crops...",
+         "Disinfect the tools and..."
+     ]
+},
+```
 
 ## URL
 `"disease_details": ["url"]`
