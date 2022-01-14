@@ -9,7 +9,7 @@ To get plant health information, be sure to include one of the following modifie
 * `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
 
 🆕 To get additional information about the suggested diseases (like disease description), specify the required info in the following parameter in your request:
-* `diseases_info` - list of strings, see the details in the [disease info specification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details).
+* `disease_details` - list of strings, see the details in the [disease info specification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details).
 
 Use modifier `disease_similar_images` to get similar images of the plant health issue [more info here](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images).
 
