@@ -22,7 +22,7 @@ requests.post(
         # "modifiers": ["health_auto", "disease_similar_images"],
         # "modifiers": ["heath_probability"],
         "plant_details": ["common_names", "url", "wiki_description", "taxonomy"],
-        "disease_details": ["classification", "common_names", "url", "description"]},
+        "disease_details": ["classification", "common_names", "description", "treatment", "url"]},
     headers={
         "Content-Type": "application/json",
         "Api-Key": "Ask for one: https://web.plant.id/api-access-request/"}
