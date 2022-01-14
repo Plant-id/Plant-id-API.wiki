@@ -19,10 +19,10 @@ Plant.id API provides representative images of a suggested taxon (species or gen
 [See explanation video.](https://youtu.be/nT-LimQn0dk)
 
 * `"similar_images"` - similar images of the suggested taxon (species or genus)
-* `"disease_similar_images"` - similar images of the suggested health issue (works only when `"health_all"` or `"health_auto"` modifier is used and plant is not healthy)
+* `"disease_similar_images"` - similar images of the suggested health issue (works only when `"health_all"` or `"health_auto"` modifier is used and the plant is not healthy)
 
 # Plant Health Assessment
-Use one of the following modifiers to get the health status of your plant. Learn about the model specification on [the product website](https://web.plant.id/plant-health-assessment/).
+Use one of the following modifiers to get the health status of your plant. Learn about the model specification on [the product website](https://web.plant.id/plant-health-assessment/) or see the technical documentation on [Plant.id Health Assessment feature](https://github.com/flowerchecker/Plant-id-API/wiki/Plant.id-Health-Assessment).
 
 * `"health_all"` - get plant health assessment (costs 1 extra credit)
 
