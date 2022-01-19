@@ -20,7 +20,7 @@ requests.post(
         "images": images,
         "modifiers": ["health_all", "disease_similar_images"],
         # "modifiers": ["health_auto", "disease_similar_images"],
-        # "modifiers": ["heath_probability"],
+        # "modifiers": ["health_probability"],
         "plant_details": ["common_names", "url", "wiki_description", "taxonomy"],
         "disease_details": ["classification", "common_names", "description", "treatment", "url"]},
     headers={
