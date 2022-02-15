@@ -23,7 +23,7 @@ The easiest way how to authenticate is to include `Api-Key` header with your `ap
 For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
 
 ## API endpoints
-* [**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Synchronous-identification) 🪴
+* [**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-identification) 🪴
 
 * [**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant.id-Health-Assessment) 🥀
 
