@@ -1,9 +1,10 @@
-## Plant identification
-```https://api.plant.id/v2/identify```
+_Send plant photos to our back end, wait for identification, and return the result with species suggestions._
 
-Send plant photos to our back end, wait for identification, and return the result.
+# Request
 
-### Request
+Endpoint:
+- ```https://api.plant.id/v2/identify```
+
 Request method:
 - POST
 
@@ -24,7 +25,7 @@ Optional parameters:
 
 See the request examples in different programming languages in [our repository](https://github.com/flowerchecker/Plant-id-API).
 
-### Response
+# Response
 The result in the JSON format contains a list of suggestions of possible plant species or genera (taxons). Each suggestion contains:
 - `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
 - `plant_name` - the name of the plant in our database
