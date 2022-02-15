@@ -1,4 +1,4 @@
-## Synchronous identification
+## Plant identification
 ```https://api.plant.id/v2/identify```
 
 Send plant photos to our back end, wait for identification, and return the result.
