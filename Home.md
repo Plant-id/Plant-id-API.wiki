@@ -14,7 +14,7 @@ The POST requests usually contain your data in following format:
     ...
 }
 ```
-In this format images are decoded as base64 strings. As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
+In this format images are decoded as [Base64 encoded](https://en.wikipedia.org/wiki/Base64) strings. As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
 
 ## Authentication
 
