@@ -29,13 +29,9 @@ There are two options how to send identification request - synchronously or asyn
 
 [Synchronous identification](https://github.com/flowerchecker/Plant-id-API/wiki/Synchronous-identification)
 
-[Asynchronous identification](https://github.com/flowerchecker/Plant-id-API/wiki/Asynchronous-identification)
-
 [Usage info](https://github.com/flowerchecker/Plant-id-API/wiki/Usage-info)
 
 [Delete identification](https://github.com/flowerchecker/Plant-id-API/wiki/Delete-identification)
-
-[(Un)confirm suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
 ## Features
 [Plant Details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
@@ -52,19 +48,14 @@ There are two options how to send identification request - synchronously or asyn
 The result is in the JSON format. See the [example response](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).
 
 ## Usage examples
-- [Python example - synchronous](https://github.com/flowerchecker/Plant-id-API/blob/master/python/sync_identification_example.py)
-- [Python example - asynchronous](https://github.com/flowerchecker/Plant-id-API/blob/master/python/async_identification_example.py)
-- [Java example](https://github.com/flowerchecker/Plant-id-API/tree/master/java)
-- [JavaScript example](https://github.com/flowerchecker/Plant-id-API/blob/master/javascript/sync_identification_example.html)
-- [node.js example](https://github.com/flowerchecker/Plant-id-API/tree/master/node)
-- [PHP example](https://github.com/flowerchecker/Plant-id-API/blob/master/php/sync_identification_example.php)
-- [Rust example](https://github.com/flowerchecker/Plant-id-API/tree/master/rust/async)
+- [Python](https://github.com/flowerchecker/Plant-id-API/blob/master/python/sync_identification_example.py)
+- [Java](https://github.com/flowerchecker/Plant-id-API/tree/master/java)
+- [JavaScript](https://github.com/flowerchecker/Plant-id-API/blob/master/javascript/sync_identification_example.html)
+- [node.js](https://github.com/flowerchecker/Plant-id-API/tree/master/node)
+- [PHP](https://github.com/flowerchecker/Plant-id-API/blob/master/php/sync_identification_example.php)
+- [Rust](https://github.com/flowerchecker/Plant-id-API/tree/master/rust/async)
 
 ## Online support
 See our [FAQ](https://web.plant.id/faq/).
 
 If you need help, contact us at [support@plant.id](mailto:support@plant.id).
-
----
-
-[API v1 documentation \[DEPRECATED\]](https://github.com/flowerchecker/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
