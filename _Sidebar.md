@@ -16,6 +16,9 @@
 [**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment) 🥀
 
 - [Disease Details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
+- [Similar Images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images)
+- [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
+- [Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment#response)
 
 ---
 
