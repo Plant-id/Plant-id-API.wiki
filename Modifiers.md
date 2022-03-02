@@ -2,7 +2,7 @@ The list of all available modifiers of Plant.id API. Modifiers are string values
 
 Example:
 
-`"modifiers": ["crops_fast", "similar_images", "health_all", "disease_similar_images"]`
+`"modifiers": ["crops_fast", "similar_images"]`
 
 # Speed & accuracy
 
