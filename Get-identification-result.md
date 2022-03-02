@@ -16,7 +16,9 @@ Optional parameters:
 - `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 
 ## Response
-See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).**
+[Species identification JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).
+
+[Diseases identification JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment#response).
 
 # Get multiple identifications result
 ```https://api.plant.id/v2/get_identification_result/multiple```
