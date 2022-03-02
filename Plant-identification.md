@@ -1,5 +1,7 @@
 _Send plant photos to our back end, and get the JSON result with species suggestions._
 
+See the Plant.id API [product page](https://web.plant.id/plant-identification-api/).
+
 # Request
 
 Endpoint:
@@ -14,9 +16,8 @@ Required parameters:
 Optional parameters:
 - `latitude` - geographic coordinate (float) - increases the identification accuracy
 - `longitude` - geographic coordinate (float) - increases the identification accuracy
-- `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content, health assessment etc.), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
+- `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content etc.), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available plant details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
-- `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (default `"en"`)
 - `plant_languages` - list of up to 3 language codes ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (do not combine with the parameter `plant_language`) When used the respective fields in the response will turn into dictionaries with the language code as a key.
 - `custom_id` - identifier you can set for your purpose (int)
@@ -30,7 +31,6 @@ The result in the JSON format contains a list of suggestions of possible plant s
 - `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
 - `plant_name` - the name of the plant in our database
 - `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
-- `disease_details` - info you requested (if available), see [`disease_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `probability` - certainty level that suggested plant is the one from the photo
 - `confirmed` - confirmation status (bool)
 - `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), the list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`) and license data (`license_name`, `license_url`, `citation`) if citation for the representative image is needed.
