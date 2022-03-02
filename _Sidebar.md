@@ -13,7 +13,7 @@
 - [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - [Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result)
 
-[**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant.id-Health-Assessment) 🥀
+[**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment) 🥀
 
 - [Disease Details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 
