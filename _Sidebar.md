@@ -6,7 +6,7 @@
 
 ---
 
-[**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-identification) 🌿
+[**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-identification) 🌱 
 
 - [Plant Details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
 - [Similar Images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images)
