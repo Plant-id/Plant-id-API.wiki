@@ -18,7 +18,7 @@ Optional parameters:
 - `longitude` - geographic coordinate (float) - increases the identification accuracy
 - `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
-- `custom_id` - identifier you can set for your purpose (int)
+- `custom_id` - unique identifier you can set for your purpose (int)
 - `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 
