@@ -35,7 +35,7 @@ Output example:
 ```
 
 ## Description
-`"disease_details": ["wiki_description"]`
+`"disease_details": ["description"]`
 
 The response contains a string with the disease description.
 
