@@ -120,7 +120,7 @@
             "entity_id":941,
             "name":"Water-related issue",
             "probability":0.796617925,
-            "redundant":false,
+            "redundant":true,
             "similar_images":[
                {
                   "id":"7552ee172791413db8d6c38035dc9361",
@@ -256,7 +256,7 @@
             "entity_id":942,
             "name":"Light-related issue",
             "probability":0.0469417125,
-            "redundant":false,
+            "redundant":true,
             "similar_images":[
                {
                   "id":"029eb8067b8e4d0fb596eccff65ba2d2",
@@ -435,7 +435,7 @@
             "entity_id":457,
             "name":"Animalia",
             "probability":0.0122388704,
-            "redundant":false,
+            "redundant":true,
             "similar_images":[
                {
                   "id":"cb1b23f4983d435796092387ed4840cc",
