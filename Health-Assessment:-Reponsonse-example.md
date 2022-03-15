@@ -34,7 +34,7 @@
             "entity_id":456,
             "name":"Abiotic",
             "probability":0.979583561,
-            "redundant":false,
+            "redundant":true,
             "similar_images":[
                {
                   "id":"a1dcc20392374012b5b9ab846f380b32",
