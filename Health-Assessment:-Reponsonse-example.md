@@ -100,7 +100,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic",
                   "nutrient-related issue"
