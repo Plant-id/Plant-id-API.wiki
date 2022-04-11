@@ -60,7 +60,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   
                ],
@@ -146,7 +146,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic"
                ],
@@ -188,7 +188,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic",
                   "water-related issue"
@@ -233,7 +233,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic",
                   "water-related issue"
@@ -282,7 +282,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic"
                ],
@@ -320,7 +320,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic",
                   "light-related issue"
@@ -365,7 +365,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "Animalia",
                   "Insecta"
@@ -411,7 +411,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "abiotic",
                   "nutrient-related issue",
@@ -461,7 +461,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   
                ],
@@ -509,7 +509,7 @@ The information about health status contains `is_healthy_probability` (the proba
                }
             ],
             "disease_details":{
-               "cause":"",
+               "cause":null,
                "classification":[
                   "Animalia",
                   "Insecta",
