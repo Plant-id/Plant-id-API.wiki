@@ -10,531 +10,885 @@ The information about health status contains `is_healthy_probability` (the proba
 
 ```JSON
 {
-   "id":38789359,
+   "id":250541,
    "custom_id":null,
    "meta_data":{
       "latitude":null,
       "longitude":null,
-      "date":"2022-03-14",
-      "datetime":"2022-03-14"
+      "date":"2022-04-11",
+      "datetime":"2022-04-11"
    },
-   "uploaded_datetime":1647268218.186243,
-   "finished_datetime":1647268218.660403,
+   "uploaded_datetime":1649679753.060491,
+   "finished_datetime":1649679754.544245,
    "images":[
       {
-         "file_name":"aed906825e0946e4896b87adecc2f7fb.jpg",
-         "url":"https://plant.id/media/images/aed906825e0946e4896b87adecc2f7fb.jpg"
+         "file_name":"e939d748131c4268b33f3bce67e829ea.jpg",
+         "url":"https://staging.plant.id/media/images/e939d748131c4268b33f3bce67e829ea.jpg"
       }
    ],
    "modifiers":[
       "disease_similar_images",
       "health_only"
    ],
-   "secret":"xsS...EFw",
+   "secret":"Hn7...Q3Z",
    "fail_cause":null,
    "countable":true,
    "feedback":null,
-   "is_plant_probability":0.999582946,
+   "is_plant_probability":0.999824345,
    "is_plant":true,
    "health_assessment":{
-      "is_healthy_probability":0.0002577900000000355,
+      "is_healthy_probability":0.11249713499999991,
       "is_healthy":false,
       "diseases":[
          {
             "entity_id":456,
-            "name":"Abiotic",
-            "probability":0.979583561,
+            "name":"abiotic",
+            "probability":0.8812629195,
             "redundant":true,
             "similar_images":[
                {
-                  "id":"a1dcc20392374012b5b9ab846f380b32",
-                  "similarity":0.4458144854642075,
-                  "url":"https://plant...80b32.jpg",
-                  "url_small":"https://plant...80b32.small.jpg"
+                  "id":"6019f286ea314130898a7eccbc011ce7",
+                  "similarity":0.35322799808153865,
+                  "url":"https://plant...11ce7.jpg",
+                  "url_small":"https://plant...11ce7.small.jpg"
                },
                {
-                  "id":"a541f025ab0c4b0c9ee51d6366bed54c",
-                  "similarity":0.42952132653098973,
-                  "url":"https://plant...ed54c.jpg",
-                  "url_small":"https://plant...ed54c.small.jpg"
+                  "id":"4f4c9f23e5e844bca0bca33b106df1fe",
+                  "similarity":0.31670296768175343,
+                  "url":"https://plant...f1fe.jpg",
+                  "url_small":"https://plant...f1fe.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   
                ],
                "common_names":[
                   "abiotic disorder",
                   "physiological plant disorder"
                ],
-               "description":"Abiotic disorders are not...",
+               "description":"Abiotic disorders ....",
                "treatment":{
                   "prevention":[
-                     "Choose a...",
-                     "Grow plantsl...",
-                     "Grow less..."
+                     "Choose a ....",
+                     "Grow plants ....",
+                     "Grow less ...."
                   ]
                },
                "url":"https://en.wikipedia.org/wiki/Physiological_plant_disorder",
-               "local_name":"abiotic"
-            }
-         },
-         {
-            "entity_id":801,
-            "name":"Nutrient deficiency",
-            "probability":0.812425435,
-            "redundant":false,
-            "similar_images":[
-               {
-                  "id":"934d2252e7484b98a3a5e3b25ad96a49",
-                  "similarity":0.464557864462437,
-                  "url":"https://plant...96a49.jpg",
-                  "url_small":"https://plant...96a49.small.jpg"
-               },
-               {
-                  "id":"a1dcc20392374012b5b9ab846f380b32",
-                  "similarity":0.4458144854642075,
-                  "url":"https://plant...80b32.jpg",
-                  "url_small":"https://plant...80b32.small.jpg"
-               }
-            ],
-            "disease_details":{
-               "cause":null,
-               "classification":[
-                  "abiotic",
-                  "nutrient-related issue"
-               ],
-               "common_names":null,
-               "description":"Nutrient deficiency is caused...",
-               "treatment":{
-                  "biological":[
-                     "Add manure or compost to the soil.",
-                     "Replant the...",
-                  ],
-                  "chemical":[
-                     "Apply missing...",
-                     "Apply missing...",
-                  ],
-                  "prevention":[
-                     "Supply missing nutrients regularly.",
-                     "Change the soil regularly.",
-                     "Choose suitable...",
-                  ]
-               },
-               "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/nutrients.aspx",
-               "local_name":"nutrient deficiency"
+               "local_name":"abiotic",
+               "language":"en"
             }
          },
          {
             "entity_id":941,
-            "name":"Water-related issue",
-            "probability":0.796617925,
+            "name":"water-related issue",
+            "probability":0.755133271,
             "redundant":true,
             "similar_images":[
                {
-                  "id":"7552ee172791413db8d6c38035dc9361",
-                  "similarity":0.45343005805006226,
-                  "url":"https://plant...c9361.jpg",
-                  "url_small":"https://plant...c9361.small.jpg"
+                  "id":"8c4f6e0396e34ffc8edc3838dd3855b0",
+                  "similarity":0.32370444036413903,
+                  "url":"https://plant...55b0.jpg",
+                  "url_small":"https://plant...55b0.small.jpg"
                },
                {
-                  "id":"16737a70df0f40ac9b7ba1e6a395dac7",
-                  "similarity":0.442870116260756,
-                  "url":"https://plant...5dac7.jpg",
-                  "url_small":"https://plant...5dac7.small.jpg"
+                  "id":"0a006fc5499c4f97be23be94fb686a41",
+                  "similarity":0.2883316909054816,
+                  "url":"https://plant...6a41.jpg",
+                  "url_small":"https://plant...6a41.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   "abiotic"
                ],
                "common_names":null,
-               "description":"Water-related abiotic issues...",
+               "description":"Water-related abiotic ...",
                "treatment":{
                   "biological":[
-                     "Maintain...",
-                     "Replant the...",
-                     "Select appropriate...",
-                     "Temporarily move..."
+                     "Maintain....",
+                     "Replant the ...",
+                     "Select appropriate ....",
+                     "Temporarily move ..."
                   ],
                   "prevention":[
-                     "Avoid...",
-                     "Grow less..."
+                     "Avoid ...",
+                     "Grow less ..."
                   ]
                },
                "url":"https://en.wikipedia.org/wiki/Houseplant_care#Water_requirement",
-               "local_name":"water-related issue"
+               "local_name":"water-related issue",
+               "language":"en"
             }
          },
          {
             "entity_id":899,
-            "name":"Water excess and/or uneven watering",
-            "probability":0.731636703,
-            "redundant":false,
+            "name":"water excess or uneven watering",
+            "probability":0.6154770555,
             "similar_images":[
                {
-                  "id":"6ce6be0a33e9481786f4c402ae59ea32",
-                  "similarity":0.45049937422763514,
-                  "url":"https://plant...9ea32.jpg",
-                  "url_small":"https://plant...9ea32.small.jpg"
+                  "id":"89a28ad7ab4248ddb45626227b394026",
+                  "similarity":0.33341763538604297,
+                  "url":"https://plant...4026.jpg",
+                  "url_small":"https://plant...4026.small.jpg"
                },
                {
-                  "id":"241c797be2fc4b29ab1a84de5e45b6cf",
-                  "similarity":0.44108133128982185,
-                  "url":"https://plant...5b6cf.jpg",
-                  "url_small":"https://plant...5b6cf.small.jpg"
+                  "id":"6bc8144cc00d46e49510fba143c1353c",
+                  "similarity":0.3130629863192067,
+                  "url":"https://plant...353c.jpg",
+                  "url_small":"https://plant...353c.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   "abiotic",
                   "water-related issue"
                ],
                "common_names":[
                   "overwatering"
                ],
-               "description":"Water excess and/or...",
+               "description":"Water excess ....",
                "treatment":{
                   "biological":[
-                     "Maintain...",
-                     "Select appropriate...",
-                     "Temporarily move..."
+                     "Maintain ...",
+                     "Select ...",
+                     "Temporarily move ..."
                   ],
                   "prevention":[
-                     "Improve...",
-                     "Avoid...",
-                     "Grow less..."
+                     "Improve ...",
+                     "Avoid ...",
+                     "Grow less ..."
                   ]
                },
                "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/overwatering.aspx",
-               "local_name":"water excess or uneven watering"
+               "local_name":"water excess or uneven watering",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":943,
+            "name":"nutrient-related issue",
+            "probability":0.4984011945,
+            "redundant":true,
+            "similar_images":[
+               {
+                  "id":"9927567af7424129aba947e6211e078c",
+                  "similarity":0.28816101056024934,
+                  "url":"https://plant...078c.jpg",
+                  "url_small":"https://plant...078c.small.jpg"
+               },
+               {
+                  "id":"6fffbb436ec941daaf047a3903c26db0",
+                  "similarity":0.25261827550331506,
+                  "url":"https://plant...6db0.jpg",
+                  "url_small":"https://plant...6db0.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic"
+               ],
+               "common_names":[
+                  "nutritional disease"
+               ],
+               "description":"Nutrient-related ...",
+               "treatment":{
+                  "biological":[
+                     "Replant the ..."
+                  ],
+                  "prevention":[
+                     "Change the ...",
+                     "Choose ..."
+                  ]
+               },
+               "url":"https://en.wikipedia.org/wiki/Plant_nutrition",
+               "local_name":"nutrient-related issue",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":801,
+            "name":"nutrient deficiency",
+            "probability":0.4895347355000001,
+            "similar_images":[
+               {
+                  "id":"438d7b2d9bb0469aa1f05b893e176e53",
+                  "similarity":0.3297521982187643,
+                  "url":"https://plant...6e53.jpg",
+                  "url_small":"https://plant...6e53.small.jpg"
+               },
+               {
+                  "id":"9fc0ce0d5e7d47a68671f7f33b80e2e8",
+                  "similarity":0.2593445683880853,
+                  "url":"https://plant...e2e8.jpg",
+                  "url_small":"https://plant...2e8.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic",
+                  "nutrient-related issue"
+               ],
+               "common_names":null,
+               "description":"Nutrient deficiency ...",
+               "treatment":{
+                  "biological":[
+                     "Add ...",
+                     "Replant the ..."
+                  ],
+                  "chemical":[
+                     "Apply ...",
+                     "Apply ..."
+                  ],
+                  "prevention":[
+                     "Supply ...",
+                     "Change the ...",
+                     "Choose ..."
+                  ]
+               },
+               "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/nutrients.aspx",
+               "local_name":"nutrient deficiency",
+               "language":"en"
             }
          },
          {
             "entity_id":907,
-            "name":"Water deficiency",
-            "probability":0.0486134328,
-            "redundant":false,
+            "name":"water deficiency",
+            "probability":0.26092337050000003,
             "similar_images":[
                {
-                  "id":"e952f5de2a1e4173acf0f837b67cc0cc",
-                  "similarity":0.419370111314329,
-                  "url":"https://plant...cc0cc.jpg",
-                  "url_small":"https://plant...cc0cc.small.jpg"
+                  "id":"61137afa784e40b083873fb699b35db0",
+                  "similarity":0.2875578570364563,
+                  "url":"https://plant...5db0.jpg",
+                  "url_small":"https://plant...5db0.small.jpg"
                },
                {
-                  "id":"4e42e11bc28a4ab29f07c49bee8218f2",
-                  "similarity":0.4057005420387642,
-                  "url":"https://plant...218f2.jpg",
-                  "url_small":"https://plant...218f2.small.jpg"
+                  "id":"0753f3682bf948159cac75f7b234c09d",
+                  "similarity":0.24435083771634947,
+                  "url":"https://plant...c09d.jpg",
+                  "url_small":"https://plant...c09d.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   "abiotic",
                   "water-related issue"
                ],
                "common_names":[
                   "drought"
                ],
-               "description":"Water deficiency is similar...",
+               "description":"Water deficiency ...",
                "treatment":{
                   "biological":[
-                     "Maintain suitable...",
-                     "For potted...",
-                     "Replant the...",
-                     "Temporarily move the plant..."
+                     "Maintain ...",
+                     "For potted ...",
+                     "Replant the ...",
+                     "Temporarily move ..."
                   ],
                   "chemical":[
-                     "You may apply..."
+                     "You may ..."
                   ],
                   "prevention":[
-                     "Mulch plants...",
-                     "Replant...",
-                     "Grow more..."
+                     "Mulch ...",
+                     "Replant the ...",
+                     "Grow more ..."
                   ]
                },
                "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/drought.aspx",
-               "local_name":"water deficiency"
+               "local_name":"water deficiency",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":793,
+            "name":"mechanical damage",
+            "probability":0.169991687,
+            "similar_images":[
+               {
+                  "id":"671db62f127445c0bb7232485d3f8477",
+                  "similarity":0.36289768967920655,
+                  "url":"https://plant...8477.jpg",
+                  "url_small":"https://plant...8477.small.jpg"
+               },
+               {
+                  "id":"221df5ede9394f4f9f9f140f436a8c29",
+                  "similarity":0.3535428592307021,
+                  "url":"https://plant...8c29.jpg",
+                  "url_small":"https://plant...8c29.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic"
+               ],
+               "common_names":[
+                  "mechanical injury"
+               ],
+               "description":"Mechanical ...",
+               "treatment":{
+                  "biological":[
+                     "If possible ...",
+                     "For trees..."
+                  ],
+                  "prevention":[
+                     "Consider if ...",
+                     "Be careful ...",
+                     "For trees..."
+                  ]
+               },
+               "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/mechanical.aspx",
+               "local_name":"mechanical damage",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":786,
+            "name":"root rot",
+            "probability":0.0524275899,
+            "similar_images":[
+               {
+                  "id":"80b71496ebbc452baad26423a73a7de7",
+                  "similarity":0.4561881705805448,
+                  "url":"https://plant...7de7.jpg",
+                  "url_small":"https://plant...7de7.small.jpg"
+               },
+               {
+                  "id":"5ff429318487408aa18f79fc65b82827",
+                  "similarity":0.3259591994900992,
+                  "url":"https://plant...2827.jpg",
+                  "url_small":"https://plant...2827.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic",
+                  "water-related issue"
+               ],
+               "common_names":null,
+               "description":"Root rot ...",
+               "treatment":{
+                  "biological":[
+                     "Replant the ...",
+                     "In the ...",
+                     "If the ...",
+                     "Temporarily move ..."
+                  ],
+                  "chemical":[
+                     "If necessary..."
+                  ],
+                  "prevention":[
+                     "Improve ..",
+                     "Avoid ...",
+                     "Improve ...",
+                     "Grow less ...",
+                     "Disinfect ..."
+                  ]
+               },
+               "url":"https://en.wikipedia.org/wiki/Root_rot",
+               "local_name":"root rot",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":1082,
+            "name":"senescence",
+            "probability":0.045263454300000006,
+            "similar_images":[
+               {
+                  "id":"b540b3fde48a4fc8a1aa56700e34d6bd",
+                  "similarity":0.3611578842312591,
+                  "url":"https://plant...d6bd.jpg",
+                  "url_small":"https://plant...d6bd.small.jpg"
+               },
+               {
+                  "id":"bbc91199611f428cb4d8ac5b8752dca4",
+                  "similarity":0.31413167239009865,
+                  "url":"https://plant...dca4.jpg",
+                  "url_small":"https://plant...dca4.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  
+               ],
+               "common_names":[
+                  "aging"
+               ],
+               "description":"Senescence is ...",
+               "treatment":{
+                  "biological":[
+                     "Remove ..."
+                  ],
+                  "prevention":[
+                     "Prevent ..."
+                  ]
+               },
+               "url":"https://en.wikipedia.org/wiki/Plant_senescence",
+               "local_name":"senescence",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":923,
+            "name":"nutrient excess",
+            "probability":0.0444969535,
+            "similar_images":[
+               {
+                  "id":"81a28299d6af4b028d34e19399637632",
+                  "similarity":0.3978709784357089,
+                  "url":"https://plant...7632.jpg",
+                  "url_small":"https://plant...7632.small.jpg"
+               },
+               {
+                  "id":"1648a7f659f348b99102d4391fbe1802",
+                  "similarity":0.35314900368106006,
+                  "url":"https://plant...1802.jpg",
+                  "url_small":"https://plant...1802.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic",
+                  "nutrient-related issue"
+               ],
+               "common_names":[
+                  "nutrient toxicity"
+               ],
+               "description":"Some of ...",
+               "treatment":{
+                  "biological":[
+                     "Remove excess ...",
+                     "Check the ..."
+                  ],
+                  "prevention":[
+                     "Avoid ..."
+                  ]
+               },
+               "url":null,
+               "local_name":"nutrient excess",
+               "language":"en"
             }
          },
          {
             "entity_id":942,
-            "name":"Light-related issue",
-            "probability":0.0469417125,
+            "name":"light-related issue",
+            "probability":0.043160364,
             "redundant":true,
             "similar_images":[
                {
-                  "id":"029eb8067b8e4d0fb596eccff65ba2d2",
-                  "similarity":0.50554465035443,
-                  "url":"https://plant...ba2d2.jpg",
-                  "url_small":"https://plant...ba2d2.small.jpg"
+                  "id":"d3496defcd2749128962771b1aab3d64",
+                  "similarity":0.3716190953667289,
+                  "url":"https://plant...3d64.jpg",
+                  "url_small":"https://plant...3d64.small.jpg"
                },
                {
-                  "id":"0998327a5d32486695ecc11ffbdaaa20",
-                  "similarity":0.42036111589662106,
-                  "url":"https://plant...aaa20.jpg",
-                  "url_small":"https://plant...aaa20.small.jpg"
+                  "id":"717981a9dd3c4626859ddc3c52a9a10a",
+                  "similarity":0.3635130515310409,
+                  "url":"https://plant...a10a.jpg",
+                  "url_small":"https://plant...a10a.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   "abiotic"
                ],
                "common_names":null,
-               "description":"A light-related issue...",
+               "description":"A light-related issue ...",
                "treatment":{
                   "biological":[
-                     "Provide the..."
+                     "Provide the ..."
                   ],
                   "prevention":[
-                     "Grow less..."
+                     "Grow less ..."
                   ]
                },
                "url":"https://en.wikipedia.org/wiki/Grow_light#Light_requirements_of_plants",
-               "local_name":"light-related issue"
+               "local_name":"light-related issue",
+               "language":"en"
             }
          },
          {
-            "entity_id":835,
-            "name":"Sunburn",
-            "probability":0.0348872133,
-            "redundant":false,
+            "entity_id":459,
+            "name":"Bacteria",
+            "probability":0.035619273800000004,
             "similar_images":[
                {
-                  "id":"029eb8067b8e4d0fb596eccff65ba2d2",
-                  "similarity":0.5055446503544307,
-                  "url":"https://plant...ba2d2.jpg",
-                  "url_small":"https://plant...ba2d2.small.jpg"
+                  "id":"a812b80542674dd1963afd22c465ea7d",
+                  "similarity":0.44409894985503673,
+                  "url":"https://plant...ea7d.jpg",
+                  "url_small":"https://plant...ea7d.small.jpg"
                },
                {
-                  "id":"915704efc1984ffa9113f01a439c6b10",
-                  "similarity":0.481344256537652,
-                  "url":"https://plant...c6b10.jpg",
-                  "url_small":"https://plant...c6b10.small.jpg"
+                  "id":"d43f57fdeacb447a8bd325eb51a0a808",
+                  "similarity":0.28919300829744093,
+                  "url":"https://plant...a808.jpg",
+                  "url_small":"https://plant...a808.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
-                  "abiotic",
-                  "light-related issue"
-               ],
-               "common_names":[
-                  "sunscald",
-                  "scorch"
-               ],
-               "description":"Too much light can...",
-               "treatment":{
-                  "biological":[
-                     "Move the plant...",
-                     "Do not remove...",
-                     "Shade..."
-                  ],
-                  "prevention":[
-                     "Grow the...",
-                     "Grow less..."
-                  ]
-               },
-               "url":"https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/pests-and-problems/environmental/scorch.aspx",
-               "local_name":"sunburn"
-            }
-         },
-         {
-            "entity_id":838,
-            "name":"Feeding damage by insects",
-            "probability":0.0149527593,
-            "redundant":false,
-            "similar_images":[
-               {
-                  "id":"e0995594d10243d9935ec028fa804fa4",
-                  "similarity":0.3134562643403133,
-                  "url":"https://plant...04fa4.jpg",
-                  "url_small":"https://plant...04fa4.small.jpg"
-               },
-               {
-                  "id":"0e2bece73b0b4728a5cda9011ed5ae02",
-                  "similarity":0.3106891833077452,
-                  "url":"https://plant...5ae02.jpg",
-                  "url_small":"https://plant...5ae02.small.jpg"
-               }
-            ],
-            "disease_details":{
-               "cause":null,
-               "classification":[
-                  "Animalia",
-                  "Insecta"
+                "cause":null,
+                "classification":[
+                  
                ],
                "common_names":null,
-               "description":"Feeding damage by insects...",
+               "description":"Bacterial infections ...",
                "treatment":{
                   "biological":[
-                     "Apply ecological...",
-                     "Introduce natural...",
-                     "Isolate the infested..."
+                     "If possible ..."
                   ],
                   "chemical":[
-                     "If necessary, apply insecticide."
+                     "If necessary..."
                   ],
                   "prevention":[
-                     "Encourage the...",
-                     "Apply dormant...",
-                     "Inspect new plants for..."
+                     "Use resistant ...",
+                     "Disinfect ...",
+                     "Maintain ...",
+                     "Avoid ...",
+                     "Use healthy..."
                   ]
                },
-               "url":"https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/management/different-pests-different-damage.html",
-               "local_name":"feeding damage by insects"
-            }
-         },
-         {
-            "entity_id":803,
-            "name":"Potassium deficiency",
-            "probability":0.0144948307,
-            "redundant":false,
-            "similar_images":[
-               {
-                  "id":"ca71f28411b347ba95cfa82ea260e70f",
-                  "similarity":0.406572644213655,
-                  "url":"https://plant...0e70f.jpg",
-                  "url_small":"https://plant...0e70f.small.jpg"
-               },
-               {
-                  "id":"09b6425026fc497bafaa93f044066db4",
-                  "similarity":0.38661433276865503,
-                  "url":"https://plant...66db4.jpg",
-                  "url_small":"https://plant...66db4.small.jpg"
-               }
-            ],
-            "disease_details":{
-               "cause":null,
-               "classification":[
-                  "abiotic",
-                  "nutrient-related issue",
-                  "nutrient deficiency"
-               ],
-               "common_names":[
-                  "K deficiency"
-               ],
-               "description":"Potassium plays a key...",
-               "treatment":{
-                  "biological":[
-                     "Add manure or compost to the soil.",
-                     "Add wood ash.",
-                     "Replant the...",
-                  ],
-                  "chemical":[
-                     "Apply missing...",
-                     "Apply missing...",
-                  ],
-                  "prevention":[
-                     "Supply missing nutrients regularly.",
-                     "Change the soil regularly.",
-                     "Choose suitable...",
-                  ]
-               },
-               "url":"https://en.wikipedia.org/wiki/Potassium_deficiency_(plants)",
-               "local_name":"potassium deficiency"
+               "url":"https://en.wikipedia.org/wiki/Bacteria",
+               "local_name":"Bacteria",
+               "language":"en"
             }
          },
          {
             "entity_id":457,
             "name":"Animalia",
-            "probability":0.0122388704,
+            "probability":0.033922299700000005,
             "redundant":true,
             "similar_images":[
                {
-                  "id":"cb1b23f4983d435796092387ed4840cc",
-                  "similarity":0.39641161083949306,
-                  "url":"https://plant...840cc.jpg",
-                  "url_small":"https://plant...840cc.small.jpg"
+                  "id":"5432fb2a52b94c69a3ea6a1d7c7b5364",
+                  "similarity":0.2145572258673089,
+                  "url":"https://plant...5364.jpg",
+                  "url_small":"https://plant...5364.small.jpg"
                },
                {
-                  "id":"2fe46c9676e9459eaff2521fdd310a3a",
-                  "similarity":0.3288594006707827,
-                  "url":"https://plant...10a3a.jpg",
-                  "url_small":"https://plant...10a3a.small.jpg"
+                  "id":"0d0cc155b80f4490854b646eb76c4df2",
+                  "similarity":0.2093506729523027,
+                  "url":"https://plant...4df2.jpg",
+                  "url_small":"https://plant...4df2.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   
                ],
                "common_names":[
                   "pests"
                ],
-               "description":"Disorders induced by organisms...",
+               "description":"Disorders induced ...",
                "treatment":{
                   "biological":[
-                     "Remove pests...",
-                     "Apply ecological...",
-                     "Introduce natural...",
-                     "Isolate the infested..."
+                     "Remove pests ...",
+                     "Apply ...",
+                     "Introduce ...",
+                     "Isolate the ..."
                   ],
                   "chemical":[
-                     "If necessary, apply..."
+                     "If necessary..."
                   ],
                   "prevention":[
-                     "Encourage the presence...",
-                     "Apply dormant...",
-                     "Inspect new plants for..."
+                     "Encourage the ...",
+                     "Apply ...",
+                     "Inspect ..."
                   ]
                },
                "url":"https://en.wikipedia.org/wiki/Animal",
-               "local_name":"Animalia"
+               "local_name":"Animalia",
+               "language":"en"
             }
          },
          {
-            "entity_id":925,
-            "name":"Impact of sap-sucking insects",
-            "probability":0.0118001457,
-            "redundant":false,
+            "entity_id":838,
+            "name":"feeding damage by insects",
+            "probability":0.031842440400000005,
+            "redundant":true,
             "similar_images":[
                {
-                  "id":"acd0e4e848bb41d19f7a2e007c889151",
-                  "similarity":0.4216526530523182,
-                  "url":"https://plant...89151.jpg",
-                  "url_small":"https://plant...89151.small.jpg"
+                  "id":"890ddc5a4893496c85911fb385e5870c",
+                  "similarity":0.27597327160745616,
+                  "url":"https://plant...870c.jpg",
+                  "url_small":"https://plant...870c.small.jpg"
                },
                {
-                  "id":"dbc0b63526594c4197958397fd1f7eba",
-                  "similarity":0.37474691239870006,
-                  "url":"https://plant...f7eba.jpg",
-                  "url_small":"https://plant...f7eba.small.jpg"
+                  "id":"82f8fcfec7b4467c866b0ec0a83eb1cd",
+                  "similarity":0.27521935360035243,
+                  "url":"https://plant...b1cd.jpg",
+                  "url_small":"https://plant...b1cd.small.jpg"
                }
             ],
             "disease_details":{
-               "cause":null,
-               "classification":[
+                "cause":null,
+                "classification":[
                   "Animalia",
-                  "Insecta",
-                  "feeding damage by insects",
-                  "sap-sucking pests"
+                  "Insecta"
                ],
                "common_names":null,
-               "description":"Group of pests including...",
+               "description":"Feeding damage ...",
                "treatment":{
                   "biological":[
-                     "Apply...",
-                     "Introduce...",
-                     "Isolate the infested..."
+                     "Apply ...",
+                     "Introduce ...",
+                     "Isolate the ..."
                   ],
                   "chemical":[
-                     "If necessary, apply insecticide."
+                     "If necessary..."
                   ],
                   "prevention":[
-                     "Encourage the...",
-                     "Apply...",
-                     "Inspect new..."
+                     "Encourage the ...",
+                     "Apply ...",
+                     "Inspect new ..."
                   ]
                },
-               "url":"https://plant...",
-               "local_name":"impact of sap-sucking insects"
+               "url":"https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/management/different-pests-different-damage.html",
+               "local_name":"feeding damage by insects",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":1118,
+            "name":"sap-sucking pests",
+            "probability":0.0288028121,
+            "similar_images":[
+               {
+                  "id":"41db3b4ab6e34374ac94ef9d4d85d6a4",
+                  "similarity":0.3030338320788988,
+                  "url":"https://plant...d6a4.jpg",
+                  "url_small":"https://plant...d6a4.small.jpg"
+               },
+               {
+                  "id":"890ddc5a4893496c85911fb385e5870c",
+                  "similarity":0.27597327160745616,
+                  "url":"https://plant...870c.jpg",
+                  "url_small":"https://plant...870c.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "Animalia",
+                  "Insecta",
+                  "feeding damage by insects"
+               ],
+               "common_names":null,
+               "description":"Group of ...",
+               "treatment":{
+                  "biological":[
+                     "Apply ...",
+                     "Introduce ...",
+                     "Isolate the ..."
+                  ],
+                  "chemical":[
+                     "If necessary..."
+                  ],
+                  "prevention":[
+                     "Encourage the ...",
+                     "Apply ...",
+                     "Inspect ..."
+                  ]
+               },
+               "url":null,
+               "local_name":"sap-sucking pests",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":910,
+            "name":"thrips",
+            "probability":0.028646811799999998,
+            "similar_images":[
+               {
+                  "id":"51284068939d4a729f328b2c824ba5ee",
+                  "similarity":0.355126494796126,
+                  "url":"https://plant...a5ee.jpg",
+                  "url_small":"https://plant...a5ee.small.jpg"
+               },
+               {
+                  "id":"8b947ab11cfe47d1bbc2e171d85a57de",
+                  "similarity":0.3395608421495043,
+                  "url":"https://plant...57de.jpg",
+                  "url_small":"https://plant...57de.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":"Thysanoptera",
+                "classification":[
+                  "Animalia",
+                  "Insecta"
+               ],
+               "common_names":null,
+               "description":"Thrips are ...",
+               "treatment":{
+                  "biological":[
+                     "Remove pests ...",
+                     "Apply ...",
+                     "Introduce ..."
+                  ],
+                  "chemical":[
+                     "If necessary..."
+                  ],
+                  "prevention":[
+                     "Encourage the ...",
+                     "Quarantine ...",
+                     "Maintain ..."
+                  ]
+               },
+               "url":"https://en.wikipedia.org/wiki/Thrips",
+               "local_name":"thrips",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":465,
+            "name":"Insecta",
+            "probability":0.0240045786,
+            "redundant":true,
+            "similar_images":[
+               {
+                  "id":"9f08effde25a4e26a62f3d5efb1213bb",
+                  "similarity":0.3541280038283442,
+                  "url":"https://plant...13bb.jpg",
+                  "url_small":"https://plant...13bb.small.jpg"
+               },
+               {
+                  "id":"092176d6c7ad43cb94e9b9de53769f09",
+                  "similarity":0.3355367662180084,
+                  "url":"https://plant...9f09.jpg",
+                  "url_small":"https://plant...9f09.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "Animalia"
+               ],
+               "common_names":[
+                  "insects"
+               ],
+               "description":"Class Insecta ...",
+               "treatment":{
+                  "biological":[
+                     "Remove ...",
+                     "Apply ...",
+                     "Introduce ...",
+                     "Isolate the ..."
+                  ],
+                  "chemical":[
+                     "If necessary...",
+                     "Choose ..."
+                  ],
+                  "prevention":[
+                     "Encourage the ...",
+                     "Apply ...",
+                     "Inspect ..."
+                  ]
+               },
+               "url":"https://en.wikipedia.org/wiki/Insect",
+               "local_name":"Insecta",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":900,
+            "name":"light or heat source damage",
+            "probability":0.0239548534,
+            "similar_images":[
+               {
+                  "id":"59dbe64673bb4319818d8afc14bb7ac3",
+                  "similarity":0.2965442126630846,
+                  "url":"https://plant...7ac3.jpg",
+                  "url_small":"https://plant...7ac3.small.jpg"
+               },
+               {
+                  "id":"ac8f9dde479943e1a99de5f4c99edbe8",
+                  "similarity":0.2641839866074899,
+                  "url":"https://plant...dbe8.jpg",
+                  "url_small":"https://plant...dbe8.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic",
+                  "light-related issue"
+               ],
+               "common_names":null,
+               "description":"Exposition to ...",
+               "treatment":{
+                  "biological":[
+                     "Inspect the ...",
+                     "If possible ...",
+                     "Shade the ..."
+                  ],
+                  "prevention":[
+                     "When ...",
+                     "Choose ..."
+                  ]
+               },
+               "url":null,
+               "local_name":"light or heat source damage",
+               "language":"en"
+            }
+         },
+         {
+            "entity_id":964,
+            "name":"light excess",
+            "probability":0.0226061195,
+            "similar_images":[
+               {
+                  "id":"fdfc1b49622e4260a63669892ded0d16",
+                  "similarity":0.38126038978260324,
+                  "url":"https://plant...0d16.jpg",
+                  "url_small":"https://plant...0d16.small.jpg"
+               },
+               {
+                  "id":"cb546c344542494288b4ffb27dd66555",
+                  "similarity":0.3634241747814033,
+                  "url":"https://plant...6555.jpg",
+                  "url_small":"https://plant...6555.small.jpg"
+               }
+            ],
+            "disease_details":{
+                "cause":null,
+                "classification":[
+                  "abiotic",
+                  "light-related issue"
+               ],
+               "common_names":null,
+               "description":"Too much ...",
+               "treatment":{
+                  "biological":[
+                     "Move the ...",
+                     "Shade the ...",
+                     "Do not ...",
+                     "For trees..."
+                  ],
+                  "prevention":[
+                     "Learn the ...",
+                     "Grow less ...",
+                     "Grow the ...",
+                     "For trees...",
+                     "For trees..."
+                  ]
+               },
+               "url":null,
+               "local_name":"light excess",
+               "language":"en"
             }
          }
       ]
