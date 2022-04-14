@@ -27,6 +27,3 @@
 [Get identification result](https://github.com/flowerchecker/Plant-id-API/wiki/Get-identification-result) 📥
 
 [Delete identification](https://github.com/flowerchecker/Plant-id-API/wiki/Delete-identification) 🗑️
-
----
-[Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result) 📄
