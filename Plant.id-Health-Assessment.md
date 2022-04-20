@@ -1,4 +1,4 @@
-ℹ️ *This is a **beta version!***
+⚠️ *This version is **depracated!***
 
 [Plant.id Health Assessment](https://web.plant.id/plant-health-assessment/) is a feature of Plant.id API. Plant diseases identification API provides information about the plant's health and identifies specific problems.
 
