@@ -1,4 +1,4 @@
-⚠️ *This version is **depracated!***
+⚠️ *This version is **depracated!*** [See the documentation of the current version.](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment)
 
 [Plant.id Health Assessment](https://web.plant.id/plant-health-assessment/) is a feature of Plant.id API. Plant diseases identification API provides information about the plant's health and identifies specific problems.
 
@@ -8,7 +8,7 @@ To get plant health information, be sure to include one of the following modifie
 * `"health_all"` - get plant health information (costs additional identification credit)
 * `"health_auto"` - get plant health information only in case the plant is **not** healthy (costs additional identification credit, only when the plant is not healthy)
 
-🆕 To get additional information about the suggested diseases (like disease description and treatment), specify the required info in the following parameter in your request:
+To get additional information about the suggested diseases (like disease description and treatment), specify the required info in the following parameter in your request:
 * `disease_details` - list of strings, see the details in the [disease info specification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details).
 
 Use modifier `disease_similar_images` to get similar images of the plant health issue [more info here](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images).
@@ -141,12 +141,12 @@ You can find this JSON structure in the response of Plant.id API.
 ```
 
 # Diseases
-If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `diseases` list. There are 8 root categories: Abiotic, Animalia, Bacteria, Canker, Chromista, Fungi, Senescence, and Viruses. 
+If the plant is not healthy (`is_healthy` is `false`), the problems are listed in the `diseases` list. There are 9 root categories: Abiotic, Animalia, Bacteria, Canker, Chromista, Dead plant, Fungi, Senescence, and Viruses. 
 
 With Plant.id API you can recognize:
-* 39 classes of fungal diseases (e.g. powdery mildew and diseases caused by Alternaria)
-* 15 classes of abiotic disorders (e.g. nutrient deficiencies and inappropriate watering)
-* 14 classes of pests (e.g. thrips and aphids)
-* 9 classes of chromista (e.g. downy mildew)
-* 7 classes of viruses (e.g. Hosta virus X)
-* 6 classes of bacterial diseases (e.g. crown gall)
+* 28 classes of fungal diseases (e.g. powdery mildew and diseases caused by Alternaria)
+* 18 classes of abiotic disorders (e.g. nutrient deficiencies and inappropriate watering)
+* 17 classes of pests (e.g. thrips and aphids)
+* 7 classes of chromista (e.g. downy mildew)
+* 5 classes of viruses (e.g. Hosta virus X)
+* 5 classes of bacterial diseases (e.g. crown gall)
