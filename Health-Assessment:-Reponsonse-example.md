@@ -1,13 +1,3 @@
-The result in the JSON format contains information about the health status of the plant and a list of suggestions of possible diseases. Each suggestion contains:
-- `entity_id` - a unique identifier for each disease that will not change over time
-- `name` -  the name of the disease in our database (Latin or English)
-- `probability` - certainty level that the suggested disease is in the picture
-- `redundant` - a boolean value indicating that the class can be discarded when the difference between the predicted `probability` of parent (higher in the hierarchy) and child class (lower in the hierarchy) is insignificant
-- `similar_images` - a list of representative images of the identified disease carefully selected by the model so it resembles the input image ([Similar images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images) are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), the list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`)
-- `disease_details` -  info you requested (if available) about suggested diseases, see [Disease details documentation page](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
-
-The information about health status contains `is_healthy_probability` (the probability that the plant has a disease) and a boolean attribute `is_healthy`, suggesting whether the plant is healthy or sick.
-
 ```JSON
 {
    "id":250541,
