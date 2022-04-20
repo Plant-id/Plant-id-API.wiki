@@ -1,13 +1,3 @@
-The result in the JSON format contains a list of suggestions of possible plant species or genuses (taxons). Each suggestion contains:
-- `id` - id of the suggestion (you can use to [(un)confirm the suggestion](https://github.com/flowerchecker/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion))
-- `plant_name` - the name of the plant in our database
-- `plant_details` - info you requested (if available), see [`plant_details` documentation](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
-- `probability` - certainty level that suggested plant is the one from the photo
-- `confirmed` - confirmation status (bool)
-- `similar-images` - list of representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), the list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`)
-
-In addition to species suggestions, a parameter `is_plant_probability` is also available. It expresses the probability if there is a plant in the photo. Can be used, for example, to filter irrelevant photos.
-
 ```json
 {
    "id":22062232,
