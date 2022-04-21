@@ -35,4 +35,4 @@ The result in the JSON format contains information about the health status of th
 
 The information about health status contains `is_healthy_probability` (the probability that the plant has a disease) and a boolean attribute `is_healthy`, suggesting whether the plant is healthy or sick.
  
-See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Health-Assessment:-Reponsonse-example).**
+See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Health-Assessment:-Response-example).**
