@@ -8,11 +8,11 @@ All provided details will be in English. If you are interested in another specif
 Be aware, that **not every disease has all details available**!
 
 **Plant.id API provide following plant details:**
-* [Cause](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#cause)
+* [Cause](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#cause) 🆕
 * [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#common-names)
 * [Classification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#classification)
 * [Description](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#description-from-wikipedia)
-* [Treatment](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#treatment) 🆕
+* [Treatment](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#treatment) 
 * [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#url)
 
 ## Cause
