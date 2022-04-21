@@ -12,6 +12,8 @@ Be aware, that **not every disease has all details available**!
 * [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#common-names)
 * [Classification](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#classification)
 * [Description](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#description-from-wikipedia)
+* [Language](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#language) 🆕
+* [Local name](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#local-name) 🆕
 * [Treatment](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#treatment) 
 * [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#url)
 
@@ -52,6 +54,20 @@ The response contains a string with the disease description.
 Output example:
 ```JSON
 "description": "Abiotic disorders are not induced by living organisms but by unsuitable environmental conditions, such as drought stress, freeze injury, nutrient deficiency, or improper watering or planting conditions."
+```
+## Language
+Each response contains a string with a language code. The default language is English.
+
+Output example:
+```JSON
+ "language":"en"
+```
+## Local name
+Each response contains a string with a localized name. The default language is English.
+
+Output example:
+```JSON
+"local_name":"water-related issue"
 ```
 
 ## Treatment
