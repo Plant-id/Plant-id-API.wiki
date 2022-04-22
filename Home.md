@@ -41,7 +41,9 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 - [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 
 ## API response example
-The result is in the JSON format. See the [example response](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).
+The result is in the JSON format.
+- [Species identification response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json)
+- [Health assessment response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json)
 
 ## Usage examples
 - [Python](https://github.com/flowerchecker/Plant-id-API/blob/master/python/sync_identification_example.py)
