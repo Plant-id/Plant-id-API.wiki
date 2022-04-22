@@ -1,4 +1,4 @@
-There is a list of additional information you can get in the response of the `\identify` or `\get_identification_result` request.
+There is a list of additional information you can get in the response of the `/identify` or `/get_identification_result` request.
 To get specific information, include strings listed bellow in the list of `plant_details` parameter.
 
 So if you want to get, for example, *common names*, *taxonomy* and *URL* of the suggested plants, this should be in your request: `"plant_details": ["common_names", "taxonomy", "url"]`.
