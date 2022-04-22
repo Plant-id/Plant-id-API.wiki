@@ -50,6 +50,7 @@ The result is in the JSON format. See the [example response](https://github.com/
 - [node.js](https://github.com/flowerchecker/Plant-id-API/tree/master/node)
 - [PHP](https://github.com/flowerchecker/Plant-id-API/blob/master/php/sync_identification_example.php)
 - [Rust](https://github.com/flowerchecker/Plant-id-API/tree/master/rust/async)
+- [Swift](https://github.com/flowerchecker/Plant-id-API/tree/master/swift)
 
 ## Online support
 See our [FAQ](https://web.plant.id/faq/).
