@@ -1,4 +1,4 @@
-There is a list of additional information about plant diseases you can get in the response of the `\identify` or `\get_identification_result` request.
+There is a list of additional information about plant diseases you can get in the response of the `/identify` or `/get_identification_result` request.
 To get specific information, include strings listed below in the list of `disease_details` parameters.
 
 So if you want to get, for example, *common names*, *description* and *URL* of the suggested plant diseases, this should be in your request: `"disease_details": ["common_names", "url", "description"]`.
