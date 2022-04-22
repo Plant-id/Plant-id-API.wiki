@@ -11,14 +11,14 @@
 - [Plant Details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
 - [Similar Images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images)
 - [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
-- [Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result)
+- [Response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json)
 
 [**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment) 🥀
 
 - [Disease Details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - [Similar Images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images)
 - [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
-- [Response example](https://github.com/flowerchecker/Plant-id-API/wiki/Health-Assessment:-Response-example)
+- [Response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json)
 
 ---
 
