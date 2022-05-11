@@ -20,7 +20,7 @@ Example:
 {
    "Abiotic":{
       "entity_id":456,
-      "parent":"None",
+      "parent":null,
       "parents":[    
       ]
    },
