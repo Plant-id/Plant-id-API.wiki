@@ -1,4 +1,4 @@
-Get list of all diseases classes identified by the **[Plant.id Health assesment](https://web.plant.id/plant-health-assessment/)**.
+Get a list of all disease classes identified by the **[Plant.id Health assesment](https://web.plant.id/plant-health-assessment/)**.
 
 You need to [authenticate with your API key](https://github.com/Plant-id/Plant-id-API/wiki/Authentication) when sending the request. No additional parameters are required.
 
@@ -13,7 +13,10 @@ Request method:
 - POST
 
 # Response
-The response is a simple JSON. Keys represent diseases classes, which Plant.id can identify.
+The response is a simple JSON. Keys represent diseases classes, which Plant.id can identify and include the following information:
+* `"entity_id"` - unique identifier of the disease
+* `"parent"` - nearest parent class (higher in the hierarchy of the disease classes)
+* `"parents"` - list of all parent classes in our hierarchy of the disease classes
 
 Example:
 ```
