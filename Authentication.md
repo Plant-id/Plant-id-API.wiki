@@ -1,4 +1,4 @@
-You will need your API key - get one [here](https://web.plant.id/plant-identification-api/). There are 3 possible ways of authentication:
+You will need your API key - get one [here](https://admin.mlapi.ai/signup). There are 3 possible ways of authentication:
 
 ## Using the request header
 Set the `Api-Key` key in the headers json.
