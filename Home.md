@@ -17,7 +17,7 @@ In this format images are decoded as [Base64 encoded](https://en.wikipedia.org/w
 As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
 
 ## Authentication
-For authentication you need personal `api_key` ([request one here](https://web.plant.id/api-access-request/)).
+For authentication you need personal `api_key` ([request one here](https://admin.mlapi.ai/signup)).
 
 The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
 For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
