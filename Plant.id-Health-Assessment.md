@@ -40,7 +40,7 @@ The result in the JSON format contains information about the health status of th
 
 The information about health status contains `is_healthy_probability` (the probability that the plant has a disease) and a boolean attribute `is_healthy`, suggesting whether the plant is healthy or sick.
 
-You can find this JSON structure in the response of Plant.id API.
+You can find this JSON structure in the [response of Plant.id API](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json).
 ```json
  "health_assessment":{
       "is_healthy_probability":0.11249713499999991,
