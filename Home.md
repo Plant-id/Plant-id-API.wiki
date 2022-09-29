@@ -57,4 +57,4 @@ The result is in the JSON format.
 ## Online support
 See our [FAQ](https://web.plant.id/faq/).
 
-If you need help, contact us at [support@plant.id](mailto:support@plant.id).
+If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
