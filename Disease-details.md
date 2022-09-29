@@ -3,7 +3,7 @@ To get specific information, include strings listed below in the list of `diseas
 
 So if you want to get, for example, *common names*, *description* and *URL* of the suggested plant diseases, this should be in your request: `"disease_details": ["common_names", "url", "description"]`.
 
-All provided details will be in English. If you are interested in another specific language, let us know at [support@plant.id](mailto:support@plant.id).
+All provided details will be in English. If you are interested in another specific language, let us know at [support@mlapi.ai](mailto:support@mlapi.ai).
 
 Be aware, that **not every disease has all details available**!
 
