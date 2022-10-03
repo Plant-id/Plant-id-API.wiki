@@ -25,7 +25,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 ## API endpoints
 * [**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-identification) 🪴
 
-* [**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant.id-Health-Assessment) 🥀
+* [**Plant Health Assessment**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-Health-Assessment) 🥀
 
 * [API usage info](https://github.com/flowerchecker/Plant-id-API/wiki/Usage-info) ℹ️
 
