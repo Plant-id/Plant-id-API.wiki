@@ -8,16 +8,16 @@ Some details are language-specific, be sure to set the desired language in the `
 Be aware, that **not every plant has all details available**!
 
 **Plant.id API provide following plant details:**
-* [Common names](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#common-names)
-* [Description from Wikipedia](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#description-from-wikipedia)
-* [Edible/medicinal parts](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#edible-parts)
-* [GBIF species id](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#gbif-species-id)
-* [Propagation methods](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#propagation-methods)
-* [Scientific name](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#scientific-name)
-* [Synonyms](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#synonyms)
-* [Taxonomy](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#taxonomy)
-* [URL](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#url)
-* [Wikipedia images](https://github.com/Plant-id/Plant-id-API/wiki/Plant-details#wikipedia-images)
+* [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#common-names)
+* [Description from Wikipedia](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#description-from-wikipedia)
+* [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible-parts)
+* [GBIF species id](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#gbif-species-id)
+* [Propagation methods](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#propagation-methods)
+* [Scientific name](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#scientific-name)
+* [Synonyms](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#synonyms)
+* [Taxonomy](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#taxonomy)
+* [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#url)
+* [Wikipedia images](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#wikipedia-images)
 
 ## Common names
 `"plant_details": ["common_names"]`
