@@ -17,6 +17,7 @@ Be aware, that **not every plant has all details available**!
 * [Synonyms](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#synonyms)
 * [Taxonomy](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#taxonomy)
 * [URL](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#url)
+* [Watering](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#watering)
 * [Wikipedia images](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#wikipedia-images)
 
 ## Common names
@@ -186,6 +187,27 @@ Output example for multiple languages (see the parameter `plant_languages`):
     "cs": "https://cs.wikipedia.org/wiki/Pampeliška_lékařská",
     "global": "http://www.plantsoftheworldonline.org/taxon/urn:lsid:ipni.org:names:254151-1"
 }
+```
+
+## Watering
+`"plant_details": ["watering"]`
+
+The response contains two values - `min` and `max`, which represents the range on the following scale of how wet the environment the plant prefers.
+
+* 1 … dry
+* 2 … medium
+* 3 … wet
+
+This numeric values can be represented with text (e.g. `min: 1`, `max: 2` → dry to medium) or with water symbols (e.g. `min: 2`, `max: 3` → 💧💧–💧💧💧)
+
+If the information for a given species is not available, the value of the `watering` key is `None`.
+
+Output example:
+```JSON
+"watering": {
+        "min": 1,
+        "max": 2
+    }
 ```
 
 ## Wikipedia images 
