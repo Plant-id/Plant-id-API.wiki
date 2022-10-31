@@ -36,5 +36,20 @@ The result in the JSON format contains information about the health status of th
 
 The information about health status contains `is_healthy_probability` (the probability that the plant has a disease) and a boolean attribute `is_healthy`, suggesting whether the plant is healthy or sick.
 
+You can retrieve the indetification results later with the use of identification `id` or `custom_id`.
  
 See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json).**
+
+## Asynchronous response retrieval
+
+You can retrieve the indetification results later with the use of identification `ID` or `CUSTOM_ID`.
+
+Do not forget to check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and return its result.
+
+URIs:
+- ```https://api.plant.id/v2/get_identification_result/ID```
+
+- ```https://api.plant.id/v2/get_identification_result/custom_id/CUSTOM_ID```
+
+Request method:
+- POST
