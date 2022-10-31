@@ -39,4 +39,42 @@ In addition to species suggestions,  fields `is_plant` and `is_plant_probability
 
 If you do not get any suggestions in the response, you may still try to get the result later with the request [get_identification_result](https://github.com/flowerchecker/Plant-id-API/wiki/Asynchronous-identification#get-identification-result).
 
+## Response example
 See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).**
+
+## Asynchronous response retrieval
+
+You can retrieve the indetification results later with the use of identification `ID` or `CUSTOM_ID`.
+
+Do not forget to check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and return its result.
+
+URIs:
+- ```https://api.plant.id/v2/get_identification_result/ID```
+
+- ```https://api.plant.id/v2/get_identification_result/custom_id/CUSTOM_ID```
+
+Request method:
+- POST
+
+Optional parameters:
+- `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available plant details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
+- `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (default `"en"`)
+- `plant_languages` - list of up to 3 language codes ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (do not combine with the parameter `plant_language`) When used the respective fields in the response will turn into dictionaries with the language code as a key.
+
+## Get multiple identifications result
+
+```https://api.plant.id/v2/get_identification_result/multiple```
+
+Get results of more identifications at once.
+
+Request method:
+- POST
+
+Specify at least one of the following parameters:
+- `ids` - list of ids provided by the identification response
+- `custom_ids` - list of ids provided by you in the identification request
+
+Optional parameters:
+- `plant_details` - list of strings, that determines which information about the plant (e.g. common names) will be included in the response, see [the list of available plant details](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details)
+- `plant_language` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (default `"en"`)
+- `plant_languages` - list of up to 3 language codes ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for language-dependent `plant_details` (do not combine with the parameter `plant_language`) When used the respective fields in the response will turn into dictionaries with the language code as a key.
