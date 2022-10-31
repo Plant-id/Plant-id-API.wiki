@@ -36,8 +36,6 @@ The result in the JSON format contains information about the health status of th
 
 The information about health status contains `is_healthy_probability` (the probability that the plant has a disease) and a boolean attribute `is_healthy`, suggesting whether the plant is healthy or sick.
 
-You can retrieve the indetification results later with the use of identification `id` or `custom_id`.
- 
 See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json).**
 
 ## Asynchronous response retrieval
@@ -53,3 +51,7 @@ URIs:
 
 Request method:
 - POST
+
+Optional parameters:
+- `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
+- `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
