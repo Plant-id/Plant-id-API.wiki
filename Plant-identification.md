@@ -38,7 +38,7 @@ The result in the JSON format contains a list of suggestions of possible plant s
 In addition to species suggestions,  fields `is_plant` and `is_plant_probability` are also available. `is_plant = false` indicates that sent images contain no plant and `is_plant_probability` gives more detailed information and it expresses the probability if there is a plant in the photo. These fields can be used, for example, to filter irrelevant photos.
 
 ## Response example
-See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/wiki/Example:-Response-with-identification-result).**
+See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json).**
 
 ## Asynchronous response retrieval
 
