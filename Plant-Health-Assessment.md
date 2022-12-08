@@ -19,7 +19,7 @@ Optional parameters:
 - `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English - `"en"`, German - `"de"`, and Czech - `"cs"`)
-- `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.
+- `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.
 - `custom_id` - unique identifier you can set for your purpose (int) - can be used for [handling network connection errors](https://web.plant.id/faq/#handle_network_error)
 - `datetime` - timestamp in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
