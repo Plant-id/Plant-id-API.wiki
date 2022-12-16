@@ -1,4 +1,4 @@
-When you get an output from an identification, you can confirm or unconfirm if our suggestions correspond to your plant. 
+When you get an output from an identification, you can confirm or unconfirm if our suggestions correspond to your plant. You need to authenticate to use this URI.
 
 ## Confirm
 ```https://api.plant.id/v2/confirm_suggestion/SUGGESTION_ID```
