@@ -21,7 +21,7 @@ Optional parameters:
 - `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English - `"en"`, German - `"de"`, and Czech - `"cs"`)
 - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.
 - `custom_id` - unique identifier you can set for your purpose (int) - can be used for [handling network connection errors](https://web.plant.id/faq/#handle_network_error)
-- `datetime` - timestamp in seconds (int)
+- `datetime` - [timestamp](https://en.wikipedia.org/wiki/Unix_time) in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` second, max. `20` seconds) If the identification takes more than the given number of _seconds_, identification info without any suggestion is returned.
 
 See the request examples in different programming languages in [our repository](https://github.com/flowerchecker/Plant-id-API).
