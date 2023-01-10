@@ -16,7 +16,7 @@ Optional parameters:
 - `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content, health assessment etc.), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - `callback_url` - URL where we POST results after identification is completed
 - `custom_id` - identifier you can set for your purpose (int)
-- `datetime` - timestamp in seconds (int)
+- `datetime` - [timestamp](https://en.wikipedia.org/wiki/Unix_time) in seconds (int)
 
 ### Response
 `ID` of the identification. Use it to get the identification result with one of the following requests.
