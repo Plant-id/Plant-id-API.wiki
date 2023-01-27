@@ -24,4 +24,6 @@
 
 [API usage info](https://github.com/flowerchecker/Plant-id-API/wiki/Usage-info) ℹ️
 
+[Common API error responses](https://github.com/flowerchecker/Plant-id-API/wiki/Common-API-error-responses)❓
+
 [Delete identification](https://github.com/flowerchecker/Plant-id-API/wiki/Delete-identification) 🗑️
