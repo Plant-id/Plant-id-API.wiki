@@ -1,0 +1,25 @@
+Examples of errors you may encounter while calling the API.
+
+| HTTP Response Code | Reason | Notes |
+| ------------------ | ------ | ----- |
+| 400 | Bad Request | Missing image data |
+| 400 | Bad Request | Invalid base64 image data |
+| 400 | Bad Request | Images have to be list of base64 strings |
+| 400 | Bad Request | Invalid modifier *modifier* |
+| 400 | Bad Request | Missing json data |
+| 400 | Bad Request | Invalid json data |
+| 400 | Bad Request  | Invalid JSON value error |
+| 400 | Bad Request | Data have to be dict |
+| 400 | Bad Request | Custom id is too large |
+| 400 | Bad Request | Datetime have to be int |
+| 400 | Bad Request | Datetime is too large |
+| 401 | Unauthorized | No api key provided. |
+| 401 | Unauthorized | The specified api key not found. |
+| 401 | Unauthorized | The specified api key is not active. |
+
+Debuging example in Python:
+```Python
+print(response.status_code)    # 400
+print(response.reason)         # Bad Request
+print(response.text)           # Missing image data
+```
