@@ -43,6 +43,8 @@ The result is in the JSON format.
 - [Species identification response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json)
 - [Health assessment response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json)
 
+- [Common API error responses](https://github.com/flowerchecker/Plant-id-API/wiki/Common-API-error-responses)❓
+
 ## Usage examples
 - [Python](https://github.com/flowerchecker/Plant-id-API/blob/master/python/sync_identification_example.py)
 - [Java](https://github.com/flowerchecker/Plant-id-API/tree/master/java)
