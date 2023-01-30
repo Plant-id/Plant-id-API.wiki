@@ -16,6 +16,7 @@ Examples of errors you may encounter while calling the API.
 | 401 | Unauthorized | No api key provided. |
 | 401 | Unauthorized | The specified api key not found. |
 | 401 | Unauthorized | The specified api key is not active. |
+| 429 | Too Many Requests | The specified api key reached its day credit limit (n). |
 
 Debuging example in Python:
 ```Python
