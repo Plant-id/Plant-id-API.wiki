@@ -17,6 +17,9 @@ Examples of errors you may encounter while calling the API.
 | 401 | Unauthorized | The specified api key not found. |
 | 401 | Unauthorized | The specified api key is not active. |
 | 429 | Too Many Requests | The specified api key reached its day credit limit (n). |
+| 429 | Too Many Requests | The specified api key reached its week credit limit (n). |
+| 429 | Too Many Requests | The specified api key reached its month credit limit (n). |
+| 429 | Too Many Requests | The specified api key does not have sufficient number of available credits. |
 
 Debuging example in Python:
 ```Python
