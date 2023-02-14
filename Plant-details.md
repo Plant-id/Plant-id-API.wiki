@@ -10,7 +10,7 @@ Be aware, that **not every plant has all details available**!
 **Plant.id API provide following plant details:**
 * [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#common-names)
 * [Description from Wikipedia](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#description-from-wikipedia)
-* [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible-parts)
+* [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible/medicinal-parts)
 * [GBIF species id](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#gbif-species-id)
 * [Propagation methods](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#propagation-methods)
 * [Scientific name](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#scientific-name)
