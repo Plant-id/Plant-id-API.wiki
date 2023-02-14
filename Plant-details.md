@@ -10,7 +10,7 @@ Be aware, that **not every plant has all details available**!
 **Plant.id API provide following plant details:**
 * [Common names](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#common-names)
 * [Description from Wikipedia](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#description-from-wikipedia)
-* [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible/medicinal-parts)
+* [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible-and-medicinal-parts)
 * [GBIF species id](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#gbif-species-id)
 * [Propagation methods](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#propagation-methods)
 * [Scientific name](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#scientific-name)
@@ -77,7 +77,7 @@ Output example for multiple languages (see the parameter `plant_languages`):
 
 In English, the 8413 most common plants have a description.
 
-## Edible/medicinal parts
+## Edible and medicinal parts
 `"plant_details": ["edible_parts"]`
 
 ⚠️ _Plant.id does not guarantee the data correctness and is not responsible for any damage or injury caused by the interpretation of the provided information._
