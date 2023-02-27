@@ -29,7 +29,7 @@ See the request examples in different programming languages in [our repository](
 # Response
 The result in the JSON format contains information about the health status of the plant and a list of suggestions of possible diseases. There are **9 root categories**: Abiotic, Animalia, Bacteria, Canker, Chromista, Dead plant, Fungi, Senescence, and Viruses. Each suggestion contains:
 - `entity_id` - a unique identifier for each disease that will not change over time
-- `name` -  the name of the disease in our database (Latin or English)
+- `name` -  the name of the disease in our database (Latin or English) which may change over time
 - `probability` - certainty level that the suggested disease is in the picture
 - `redundant` - a boolean value indicating that the class can be discarded when the difference between the predicted `probability` of parent (higher in the hierarchy) and child class (lower in the hierarchy) is insignificant
 - `similar_images` - a list of representative images of the identified disease carefully selected by the model so it resembles the input image ([Similar images](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers#similar-images) are included in the result only if you add the value `similar_image` in the `modifiers` list in the request.), the list contains dictionaries with image data (`id`, `similarity`, `url`, `url_small`)
