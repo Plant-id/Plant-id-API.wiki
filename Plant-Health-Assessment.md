@@ -18,7 +18,7 @@ Optional parameters:
 - `longitude` - geographic coordinate (float) - increases the identification accuracy
 - `modifiers` -  list of strings, that influences the identification process and results (speed, accuracy, response content), see [the list of available modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 - `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
-- `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English - `"en"`, German - `"de"`, Czech - `"cs"`, Spanish - `"es"`, French - `"fr"`, Italien - `"it"`, Dutch - `"nl"`, Polish - `"pl"`, Swedish - `"sv"`, Chinese - `"zh"`)
+- `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English - `"en"`, German - `"de"`, Czech - `"cs"`, Spanish - `"es"`, French - `"fr"`, Italian - `"it"`, Dutch - `"nl"`, Polish - `"pl"`, Swedish - `"sv"`, Chinese - `"zh"`)
 - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.
 - `custom_id` - unique identifier you can set for your purpose (int) - can be used for [handling network connection errors](https://web.plant.id/faq/#handle_network_error)
 - `datetime` - [timestamp](https://en.wikipedia.org/wiki/Unix_time) in seconds (int)
