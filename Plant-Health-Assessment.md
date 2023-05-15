@@ -43,8 +43,7 @@ See the **[JSON response example](https://github.com/flowerchecker/Plant-id-API/
 ## Asynchronous response retrieval
 
 You can later retrieve the identification results using the identification `ID` or `CUSTOM_ID`.
-
-Do not forget to check if identification with the given `ID` (or your `CUSTOM_ID`) has already been proceeded and return its result.
+Make sure that identification with the given `ID` (or your `CUSTOM_ID`) has already been processed.
 
 URIs:
 - ```https://api.plant.id/v2/get_identification_result/ID```
