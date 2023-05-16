@@ -1,4 +1,4 @@
-You will need your API key - get one [here](https://admin.mlapi.ai/signup). There are 3 possible ways of authentication:
+You will need your API key - [get one here](https://admin.mlapi.ai/signup). There are three ways to authenticate:
 
 ## Using the request header
 Set the `Api-Key` key in the headers json.
@@ -16,7 +16,7 @@ response = requests.post("https://api.plant.id/v2/usage_info",
 
 ## Basic authentication
 See details here: [https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization).
-Use following credentials:
+Use the following credentials:
 - **username:** "client"
 - **password:** _YOUR_API_KEY_
 
