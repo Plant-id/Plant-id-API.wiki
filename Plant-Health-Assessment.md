@@ -57,19 +57,19 @@ Optional parameters:
 - `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
 - `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
 
-## Get multiple identifications result
+## Get multiple identifications
 
 ```https://api.plant.id/v2/get_identification_result/multiple```
 
-Get results of more identifications at once.
+Get results from more identifications at once.
 
 Request method:
 - POST
 
 Specify at least one of the following parameters:
-- `ids` - list of ids provided by the identification response
-- `custom_ids` - list of ids provided by you in the identification request
+- `ids` - list of ids from the result of the identification response
+- `custom_ids` - list of ids specified by you in the identification request
 
 Optional parameters:
-- `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
+- `disease_details` -  [see](#request)
 - `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
