@@ -1,10 +1,10 @@
 # Plant.id API v2 Documentation
-[Plant.id](https://plant.id) offers a plant identification service based on machine learning. Once you [obtain the API key](https://web.plant.id/plant-identification-api/), you can try our example code to speed-up the development of your implementation.
+[Plant.id](https://plant.id) offers a machine learning-based plant identification service. Once you have [obtained the API key](https://web.plant.id/plant-identification-api/), you can try out our sample code to speed up the development of your implementation.
 
 ## API description
 Plant.id provides JSON REST API. 
-Basic usage of the API is through POST and GET requests with Content-Type `application/json`. 
-The POST requests usually contain your data in following format:
+Basic usage of the API is via POST and GET requests with Content-Type `application/json`. 
+The POST requests typically contain your data in the following format:
 ```
 {
     "str_param": "value",
@@ -12,15 +12,15 @@ The POST requests usually contain your data in following format:
     ...
 }
 ```
-In this format images are decoded as [Base64 encoded](https://en.wikipedia.org/wiki/Base64) strings.
+In this format, images are decoded as [Base64 encoded](https://en.wikipedia.org/wiki/Base64) strings.
 
-As alternative you can send your data with Content-Type `multipart/form-data`. In that case, images are send as files and your parameters as JSON string in the field `data`.
+Alternatively, you can send your data with Content-Type `multipart/form-data`. In this case, images will be sent as files and your parameters as JSON strings in the `data` field. Even if you don't want to send any additional parameters, the `data` field must be present as empty JSON {}.
 
 ## Authentication
-For authentication you need personal `api_key` ([request one here](https://admin.mlapi.ai/signup)).
+For authentication you will need a personal `api_key` ([get one here](https://admin.mlapi.ai/signup)).
 
-The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
-For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
+The easiest way how to authenticate is to include the `Api-Key` header with your `api_key`. 
+For other authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
 
 ## API endpoints
 * [**Plant Identification**](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-identification) 🪴
@@ -39,7 +39,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 - [Modifiers](https://github.com/flowerchecker/Plant-id-API/wiki/Modifiers)
 
 ## API response example
-The result is in the JSON format.
+The result is in JSON format.
 - [Species identification response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_species_identification.json)
 - [Health assessment response example](https://github.com/flowerchecker/Plant-id-API/blob/master/response_health_assessment.json)
 
