@@ -1,11 +1,11 @@
-There is a list of additional information about plant diseases you can get in the response of the `/identify` or `/get_identification_result` request.
-To get specific information, include strings listed below in the list of `disease_details` parameters.
+In the response to the `/identify` or `/get_identification_result` request, there is a list of additional plant disease information that you can specify.
+Include the strings below in the list of `disease_details` parameters.
 
-So if you want to get, for example, *common names*, *description* and *URL* of the suggested plant diseases, this should be in your request: `"disease_details": ["common_names", "url", "description"]`.
+For example, if you want to get the *common names*, *description* and *URL* of the suggested plant diseases, your request should be: `"disease_details": ["common_names", "url", "description"]`.
 
-All provided details will be in English. If you are interested in another specific language, let us know at [support@mlapi.ai](mailto:support@mlapi.ai).
+All provided details are in English. If you are interested in another language, let us know at [support@mlapi.ai](mailto:support@mlapi.ai).
 
-Be aware, that **not every disease has all details available**!
+Be aware that **not all details are available for each disease**!
 
 **Plant.id API provide following plant details:**
 * [Cause](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details#cause) 🆕
@@ -20,7 +20,7 @@ Be aware, that **not every disease has all details available**!
 ## Cause
 `"disease_details": ["cause"]`
 
-The response contains a string with a scientific name of the cause of the disease. 
+A string with the scientific name of the cause of the disease. 
 
 Output example:
 ```JSON
@@ -29,7 +29,7 @@ Output example:
 ## Common names
 `"disease_details": ["common_names"]`
 
-The response contains a list of strings with common names of the disease.
+A list of strings with common names of the disease.
 
 Output example:
 ```JSON
@@ -39,7 +39,7 @@ Output example:
 ## Classification
 `"disease_details": ["classification"]`
 
-The response contains a list of strings with parental classes in the hierarchy of the problem, sorted from the most general to the most specific.
+A list of strings with parent classes in the class hierarchy, sorted from the most general to the most specific.
 
 Output example:
 ```JSON
@@ -49,21 +49,21 @@ Output example:
 ## Description
 `"disease_details": ["description"]`
 
-The response contains a string with the disease description.
+A string with the disease description.
 
 Output example:
 ```JSON
 "description": "Abiotic disorders are not induced by living organisms but by unsuitable environmental conditions, such as drought stress, freeze injury, nutrient deficiency, or improper watering or planting conditions."
 ```
 ## Language
-Each response contains a string with a language code. The default language is English.
+A string with a language code. The default is English.
 
 Output example:
 ```JSON
  "language":"en"
 ```
 ## Local name
-Each response contains a string with a localized name. The default language is English.
+A string with a localized name. The default is English.
 
 Output example:
 ```JSON
@@ -73,9 +73,9 @@ Output example:
 ## Treatment
 `"disease_details": ["treatment"]`
 
-The response contains a JSON structure with the biological treatments, chemical treatments, and prevention for every disease suggestion. 
+A JSON-structured result containing biological treatments, chemical treatments, and prevention for every disease suggestion. 
 
-There is data for every disease in our database, but sometimes there are just no possible treatments, there is always at least one tip in the prevention category.
+There is data for every disease in our database, but sometimes there are no treatments available. However, there is always at least some information in the prevention category.
 
 Output example:
 ```JSON
@@ -101,7 +101,7 @@ Output example:
 ## URL
 `"disease_details": ["url"]`
 
-The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
+The response contains a string with the link to the plant profile page (usually Wikipedia or Google).
 
 Output example:
 ```JSON
