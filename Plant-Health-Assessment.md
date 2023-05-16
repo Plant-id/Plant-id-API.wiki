@@ -54,8 +54,8 @@ Request method:
 - POST
 
 Optional parameters:
-- `disease_details` - list of strings, that determines which information about the plant diseases (e.g. description, treatment) will be included in the response, see [the list of available disease details](https://github.com/flowerchecker/Plant-id-API/wiki/Disease-details)
-- `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
+- `disease_details` - [see the Request section](#request)
+- `language` - [see the Request section](#request)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
 
 ## Get multiple identifications
 
@@ -71,5 +71,5 @@ Specify at least one of the following parameters:
 - `custom_ids` - list of ids specified by you in the identification request
 
 Optional parameters:
-- `disease_details` -  [see](#request)
-- `language` - language code (ISO 639-1, default `"en"`) determining the language of the response (supported languages: English)<!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
+- `disease_details` - [see the Request section](#request)
+- `language` - [see the Request section](#request) <!-- - `languages` - list of up to 3 language codes (ISO 639-1) determining languages of the response (do not combine with the parameter `plant_language`) When used, the respective fields in the response will turn into dictionaries with the language code as a key.-->
