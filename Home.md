@@ -47,7 +47,7 @@ The result is in JSON format.
 
 ## Usage examples
 - [Postman Collection](https://github.com/flowerchecker/Plant-id-API/blob/master/Plant.id%20API.postman_collection.json)
-- [Python](https://github.com/flowerchecker/Plant-id-API/blob/master/python/sync_identification_example.py)
+- [Python](https://github.com/flowerchecker/Plant-id-API/tree/master/python)
 - [Java](https://github.com/flowerchecker/Plant-id-API/tree/master/java)
 - [JavaScript](https://github.com/flowerchecker/Plant-id-API/blob/master/javascript/sync_identification_example.html)
 - [node.js](https://github.com/flowerchecker/Plant-id-API/tree/master/node)
