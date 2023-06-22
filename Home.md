@@ -1,3 +1,5 @@
+**Check [documentation for API v3](https://plant.id/docs)**
+
 # Plant.id API v2 Documentation
 [Plant.id](https://plant.id) offers a machine learning-based plant identification service. Once you have [obtained the API key](https://web.plant.id/plant-identification-api/), you can try out our sample code to speed up the development of your implementation.
 
