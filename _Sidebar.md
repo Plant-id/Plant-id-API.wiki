@@ -22,6 +22,8 @@
 
 ---
 
+[API v3 vs API v2](https://github.com/flowerchecker/Plant-id-API/wiki/Major-changes-of-API-v3-vs-API-v2)
+
 [API usage info](https://github.com/flowerchecker/Plant-id-API/wiki/Usage-info) ℹ️
 
 [Common API error responses](https://github.com/flowerchecker/Plant-id-API/wiki/Common-API-error-responses)❓
