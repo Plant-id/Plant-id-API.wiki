@@ -23,6 +23,7 @@ Optional parameters:
 - `custom_id` - unique identifier you can set for your purpose (int) - can be used to [handle network connection errors](https://web.plant.id/faq/#handle_network_error)
 - `datetime` - [timestamp](https://en.wikipedia.org/wiki/Unix_time) in seconds (int)
 - `identification_timeout` - timeout limit in seconds (int, default `20` seconds, max. `20` seconds); if the identification takes longer than the given number of _seconds_, the identification info is returned without a suggestion
+- `prune_diseases` - boolean (optional) - if true: list of suggested diseases is limited to more specific diseases with general diseases such as "Abiotic" or "Water-related issue" removed.
 
 See the request examples in different programming languages in [our repository](https://github.com/flowerchecker/Plant-id-API).
 
