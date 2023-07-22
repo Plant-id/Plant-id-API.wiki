@@ -13,7 +13,7 @@ Be aware, that **not every plant has all details available**!
 * [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible-and-medicinal-parts)
 * [GBIF species id](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#gbif-species-id)
 * [Propagation methods](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#propagation-methods)
-* [Rank](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#Rank)
+* [Rank](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#rank)
 * [Scientific name](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#scientific-name)
 * [Synonyms](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#synonyms)
 * [Taxonomy](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#taxonomy)
