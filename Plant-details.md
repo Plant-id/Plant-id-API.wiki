@@ -13,6 +13,7 @@ Be aware, that **not every plant has all details available**!
 * [Edible/medicinal parts](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#edible-and-medicinal-parts)
 * [GBIF species id](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#gbif-species-id)
 * [Propagation methods](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#propagation-methods)
+* [Rank](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#Rank)
 * [Scientific name](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#scientific-name)
 * [Synonyms](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#synonyms)
 * [Taxonomy](https://github.com/flowerchecker/Plant-id-API/wiki/Plant-details#taxonomy)
@@ -123,6 +124,9 @@ Possible values:
 * `spores` - Ferns, Fungi, and Mosses produce spores (unlike flowering plants producing seeds), which can be used for propagation. Spores (gathered or purchased) are sewn into medium (e.g soil or compost). Example: ferns such as _Nephrolepis exaltata_ or _Dicksonia antarctica_.
 
 * `suckers` - Some plants produce new shoots or suckers from their roots. These shoots can be removed with roots and potted. Example: blackberries, strawberries, lilac.
+
+## Rank
+string - taxonomic rank (e.g. species, genus, family, etc.)
 
 ## Scientific name
 `"plant_details": ["name_authority"]`
