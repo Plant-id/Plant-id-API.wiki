@@ -9,6 +9,8 @@ For detailed description see [documentation for API V3](https://documenter.getpo
 -   Delete identification now uses DELETE method (not POST) and URL is changed, instead of `https://api.plant.id/v2/delete_identification/ID` use `https://plant.id/api/v3/identification/access_token`
 -   Health assessment URL changed from `https://api.plant.id/v2/health_assessment` to `https://plant.id/api/v3/health_assessment`
 -   Access both identification of plant & health assessment with modifier `"health": "all"`
+-   For Health Assessment, the default is the pruned disease list with 70 classes, instead of 90 classes. All classes can be obtained with the `full_disease_list` parameter
 -   New structure of response, introduce `input` and `result`. Plant suggestions are now in `result > classification > suggestions` and disease suggestions in `result > disease > suggestions`
+
 
 Documentation for API v2 can be found [here](https://github.com/flowerchecker/Plant-id-API/wiki).
