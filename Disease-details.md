@@ -3,7 +3,7 @@ Include the strings below in the list of `disease_details` parameters.
 
 For example, if you want to get the *common names*, *description* and *URL* of the suggested plant diseases, your request should be: `"disease_details": ["common_names", "url", "description"]`.
 
-All provided details are in English. If you are interested in another language, let us know at [support@mlapi.ai](mailto:support@mlapi.ai).
+All provided details are in English. If you are interested in another language, let us know at [support@kindwise.com](mailto:support@kindwise.com).
 
 Be aware that **not all details are available for each disease**!
 
